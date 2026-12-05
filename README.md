@@ -3,556 +3,654 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SIAM ROYAL BETTA | Curated Ornamental Betta Fish</title>
-<meta name="description" content="คัดสรรปลากัดสวยงามคุณภาพ ตรวจสอบรูปและคลิปก่อนตัดสินใจ สั่งซื้อง่ายผ่าน LINE และ WhatsApp">
+<title>SIAM ROYAL BETTA | Premium Ornamental Betta Marketplace</title>
+<meta name="description" content="คัดสรรปลากัดสวยงามคุณภาพเกรดประกวด ถ่ายจากตัวจริง 100% สั่งซื้อง่ายผ่าน LINE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 :root{
-  --cream:#f9f4eb;
-  --cream2:#f2eadc;
-  --teal:#0e3e49;
-  --teal-dark:#092c34;
-  --teal-box:#1a4d58;
-  --coral:#f3735e;
-  --coral-hover:#e2604b;
-  --sage:#e3eee7;
-  --sage-ink:#2f684e;
-  --ink:#14282e;
-  --dim:#596b70;
-  --card:#ffffff;
-  --line:#e6dfd3;
-  --ok:#158058;
+  --bg:#071511;
+  --bg2:#0c1f19;
+  --card:#10251e;
+  --card-dark:#0b1a15;
+  --border:rgba(241,203,120,.16);
+  --border-strong:rgba(241,203,120,.35);
+  --gold:#f1cb78;
+  --gold-bright:#ffe094;
+  --gold-dark:#8d6423;
+  --ink:#f5f7f6;
+  --dim:#9cb0a8;
+  --ok:#16a366;
   --warn:#d97706;
-  --bad:#8c989c;
-  --r:28px;
+  --bad:#64748b;
+  --r:24px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
   font-family:"Prompt",system-ui,"Noto Sans Thai",sans-serif;
+  background:radial-gradient(1100px 600px at 50% -10%, #133127 0%, var(--bg) 65%);
   color:var(--ink);
-  background-color:var(--cream);
-  background-image:radial-gradient(#dfd5c5 1.15px, transparent 1.15px);
-  background-size:26px 26px;
-  line-height:1.65;
+  line-height:1.6;
+  min-height:100vh;
 }
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:auto;padding:0 22px}
+.serif{font-family:"Fraunces","Prompt",Georgia,serif}
+.wrap{max-width:1220px;margin:auto;padding:0 22px}
 
+/* Top Navigation (สไตล์ Bettavaro) */
 header.topbar{
   position:sticky;
   top:0;
-  z-index:30;
-  background:rgba(249,244,235,.88);
-  backdrop-filter:blur(10px);
-  padding:16px 0;
+  z-index:40;
+  background:rgba(7,21,17,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
 }
 .nav-row{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:14px;
+  height:74px;
+  gap:16px;
 }
 .brand{
   display:flex;
   align-items:center;
   gap:12px;
 }
-.brand-badge{
-  width:42px;
-  height:42px;
-  border-radius:14px;
-  background:var(--teal);
-  color:#fff;
-  display:grid;
-  place-items:center;
-  font-size:19px;
-  box-shadow:0 6px 16px rgba(14,62,73,.18);
-}
-.brand-text strong{
-  display:block;
-  font-family:"Fraunces","Prompt",serif;
-  font-size:18px;
-  line-height:1.15;
-  color:var(--ink);
-}
-.brand-text span{
-  display:block;
-  font-size:10px;
-  font-weight:600;
-  letter-spacing:.14em;
-  color:var(--dim);
-  text-transform:uppercase;
-  margin-top:2px;
-}
-
-.nav-pill{
-  display:flex;
-  align-items:center;
-  gap:6px;
-  background:#fff;
-  border:1px solid var(--line);
-  padding:6px 10px;
-  border-radius:999px;
-  box-shadow:0 6px 20px rgba(20,40,46,.04);
-}
-.nav-pill a{
-  padding:6px 16px;
-  border-radius:999px;
-  font-size:13.5px;
-  font-weight:500;
-  color:var(--dim);
-  transition:all .15s;
-}
-.nav-pill a:hover{
-  background:var(--cream2);
-  color:var(--ink);
-}
-
-.nav-actions{
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
-.lang-pill{
-  display:inline-flex;
-  background:#fff;
-  border:1px solid var(--line);
-  padding:4px;
-  border-radius:999px;
-}
-.lang-btn{
-  border:0;
-  background:transparent;
-  padding:5px 11px;
-  border-radius:999px;
-  font-family:inherit;
-  font-size:12px;
-  font-weight:600;
-  color:var(--dim);
-  cursor:pointer;
-  transition:all .15s;
-}
-.lang-btn.on{
-  background:var(--teal);
-  color:#fff;
-}
-.btn-pill{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  padding:10px 20px;
-  border-radius:999px;
-  font-size:13.5px;
-  font-weight:600;
-  border:0;
-  cursor:pointer;
-  font-family:inherit;
-  transition:transform .15s,box-shadow .15s,background .15s;
-}
-.btn-pill:hover{transform:translateY(-2px)}
-.btn-white{
-  background:#fff;
-  color:var(--ink);
-  border:1px solid var(--line);
-}
-.btn-teal{
-  background:var(--teal);
-  color:#fff;
-  box-shadow:0 8px 20px rgba(14,62,73,.2);
-}
-.btn-coral{
-  background:var(--coral);
-  color:#fff;
-  box-shadow:0 10px 24px rgba(243,115,94,.3);
-}
-.btn-coral:hover{background:var(--coral-hover)}
-.btn-glass{
-  background:var(--teal-box);
-  color:#fff;
-  border:1px solid rgba(255,255,255,.15);
-}
-.btn-line{
-  background:#06c755;
-  color:#fff;
-  box-shadow:0 8px 20px rgba(6,199,85,.22);
-}
-
-.hero{
-  padding:20px 0 46px;
-}
-.hero-grid{
-  display:grid;
-  grid-template-columns:1fr 1.08fr;
-  gap:24px;
-  align-items:stretch;
-}
-
-.hero-left{
-  background:var(--teal);
-  color:#fff;
-  border-radius:var(--r);
-  padding:42px 38px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  box-shadow:0 22px 45px rgba(14,62,73,.18);
-}
-.eyebrow-pill{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  background:var(--teal-box);
-  border:1px solid rgba(255,255,255,.14);
-  padding:6px 14px;
-  border-radius:999px;
-  font-size:11.5px;
-  font-weight:600;
-  letter-spacing:.1em;
-  color:#dcebed;
-  width:fit-content;
-}
-.eyebrow-pill i{
-  width:8px;
-  height:8px;
-  border-radius:50%;
-  background:var(--coral);
-  display:inline-block;
-}
-.hero-left h1{
-  font-family:"Fraunces","Prompt",serif;
-  font-size:clamp(34px,4.2vw,48px);
-  line-height:1.12;
-  margin:22px 0 16px;
-  font-weight:700;
-  color:#fff;
-}
-.hero-left p{
-  margin:0 0 28px;
-  color:#c8dde1;
-  font-size:15px;
-  line-height:1.7;
-}
-.hero-cta{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-bottom:32px;
-}
-.stats-row{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-}
-.stat-box{
-  background:var(--teal-box);
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:18px;
-  padding:14px 12px;
-  text-align:center;
-}
-.stat-box strong{
-  display:block;
+.brand-logo{
   font-family:"Fraunces","Prompt",serif;
   font-size:21px;
   font-weight:700;
   color:#fff;
+  letter-spacing:-.01em;
+}
+.brand-sub{
+  border-left:1px solid var(--border-strong);
+  padding-left:12px;
+}
+.brand-sub strong{
+  display:block;
+  font-size:12px;
+  color:var(--gold);
   line-height:1.2;
 }
-.stat-box span{
+.brand-sub span{
   display:block;
-  font-size:11.5px;
-  color:#b6d0d5;
-  margin-top:3px;
-}
-
-.hero-right{
-  position:relative;
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:var(--r);
-  padding:24px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  box-shadow:0 20px 42px rgba(20,40,46,.06);
-  overflow:hidden;
-}
-.spotlight-tag{
-  position:absolute;
-  top:22px;
-  left:22px;
-  z-index:2;
-  background:var(--cream);
-  border:1px solid var(--line);
-  padding:10px 18px;
-  border-radius:18px;
-  box-shadow:0 8px 20px rgba(20,40,46,.05);
-}
-.spotlight-tag small{
-  display:block;
-  font-size:10px;
-  font-weight:700;
+  font-size:9.5px;
   letter-spacing:.12em;
-  color:#b46a3e;
+  color:var(--dim);
   text-transform:uppercase;
 }
-.spotlight-tag strong{
-  display:block;
-  font-family:"Fraunces","Prompt",serif;
-  font-size:18px;
-  color:var(--ink);
-  margin-top:1px;
-}
-.hero-photo{
-  position:relative;
-  width:100%;
-  height:100%;
-  min-height:370px;
-  border-radius:20px;
-  overflow:hidden;
-  background:linear-gradient(180deg,#0f3f4a,#08232a);
+
+.nav-links{
   display:flex;
   align-items:center;
-  justify-content:center;
+  gap:6px;
+}
+.nav-links a{
+  padding:7px 15px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:500;
+  color:var(--dim);
+  transition:all .15s;
+}
+.nav-links a:hover, .nav-links a.active{
+  background:rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.lang-switch{
+  display:inline-flex;
+  background:var(--card-dark);
+  border:1px solid var(--border);
+  border-radius:999px;
+  padding:3px;
+}
+.lang-btn{
+  border:0;
+  background:transparent;
+  color:var(--dim);
+  font-family:inherit;
+  font-size:11.5px;
+  font-weight:600;
+  padding:4px 10px;
+  border-radius:999px;
   cursor:pointer;
 }
-.hero-photo img,.hero-photo svg{
+.lang-btn.on{
+  background:var(--gold);
+  color:#0a1813;
+}
+.btn-gold{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:linear-gradient(135deg, var(--gold-bright), var(--gold));
+  color:#091712;
+  font-weight:700;
+  font-size:13px;
+  padding:10px 20px;
+  border-radius:999px;
+  border:0;
+  cursor:pointer;
+  font-family:inherit;
+  box-shadow:0 8px 24px rgba(241,203,120,.22);
+  transition:transform .15s, filter .15s;
+}
+.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.05)}
+
+/* Hero Container (กรอบใหญ่ครอบแบนเนอร์ทอง + กล่องเลือกด้านขวา ตามภาพตัวอย่าง) */
+.hero-wrap{
+  padding:26px 0 38px;
+}
+.hero-shell{
+  background:linear-gradient(145deg, #0d231c 0%, #091914 100%);
+  border:1px solid var(--border);
+  border-radius:28px;
+  padding:22px;
+  display:grid;
+  grid-template-columns:1.45fr .85fr;
+  gap:22px;
+  box-shadow:0 28px 60px rgba(0,0,0,.45);
+}
+
+/* Left Golden Promo Card */
+.gold-banner{
+  position:relative;
+  border-radius:22px;
+  padding:36px 34px;
+  background:
+    radial-gradient(450px 320px at 85% 50%, rgba(255,224,148,.32) 0%, transparent 70%),
+    linear-gradient(125deg, #5d4116 0%, #8f6523 48%, #4b3412 100%);
+  border:1px solid rgba(255,224,148,.35);
+  display:grid;
+  grid-template-columns:1.25fr .75fr;
+  gap:20px;
+  align-items:center;
+  overflow:hidden;
+}
+.banner-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.14em;
+  color:var(--gold-bright);
+  text-transform:uppercase;
+}
+.gold-banner h1{
+  font-family:"Fraunces","Prompt",serif;
+  font-size:clamp(28px,3.3vw,42px);
+  line-height:1.12;
+  margin:12px 0 12px;
+  color:#fff;
+}
+.gold-banner p{
+  margin:0 0 24px;
+  font-size:13.5px;
+  color:rgba(255,255,255,.88);
+  line-height:1.6;
+}
+
+/* Mini Betta Showcase Phone/Card inside Gold Banner */
+.banner-preview{
+  background:#0a1914;
+  border:1px solid rgba(255,224,148,.35);
+  border-radius:20px;
+  padding:12px;
+  box-shadow:0 20px 40px rgba(0,0,0,.55);
+  text-align:center;
+}
+.banner-preview small{
+  display:block;
+  font-size:10px;
+  color:var(--gold);
+  font-weight:700;
+  letter-spacing:.08em;
+  margin-bottom:8px;
+}
+.banner-preview-img{
+  aspect-ratio:4/4.2;
+  border-radius:14px;
+  overflow:hidden;
+  background:#040d0a;
+}
+.banner-preview-img img{
   width:100%;
   height:100%;
   object-fit:cover;
   display:block;
-  transition:transform .4s ease;
 }
-.hero-right:hover .hero-photo img{transform:scale(1.03)}
-
-.floating-note{
-  position:absolute;
-  right:22px;
-  bottom:22px;
-  z-index:2;
-  max-width:255px;
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:14px 16px;
-  box-shadow:0 14px 32px rgba(20,40,46,.12);
-}
-.note-badge{
-  display:inline-block;
-  background:var(--sage);
-  color:var(--sage-ink);
+.banner-preview-btn{
+  margin-top:10px;
+  display:block;
+  background:#06c755;
+  color:#fff;
   font-size:11px;
-  font-weight:600;
-  padding:3px 10px;
+  font-weight:700;
+  padding:6px 10px;
   border-radius:999px;
-  margin-bottom:6px;
-}
-.floating-note p{
-  margin:0;
-  font-size:12.5px;
-  color:var(--ink);
-  line-height:1.5;
 }
 
-section{padding:56px 0}
-.sec-head{
+/* Right Quick Browse Box ("Browse by buying option" สไตล์ภาพตัวอย่าง) */
+.quick-browse{
+  background:rgba(7,19,15,.65);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:26px 24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.quick-browse h3{
+  margin:0 0 16px;
+  font-size:14px;
+  font-weight:600;
+  color:#e2ece8;
+}
+.option-list{
+  display:grid;
+  gap:10px;
+  margin-bottom:14px;
+}
+.opt-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 16px;
+  border-radius:14px;
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border);
+  color:#fff;
+  font-size:13.5px;
+  font-weight:500;
+  cursor:pointer;
+  transition:all .15s;
+}
+.opt-row:hover{
+  background:rgba(241,203,120,.12);
+  border-color:var(--gold);
+}
+.opt-row span.arrow{color:var(--gold);font-weight:700}
+
+/* Section Headers */
+section{padding:36px 0 54px}
+.sec-bar{
   display:flex;
   flex-wrap:wrap;
   align-items:flex-end;
   justify-content:space-between;
   gap:16px;
-  margin-bottom:26px;
+  margin-bottom:22px;
 }
-.eyebrow{
-  font-size:11.5px;
+.sec-eyebrow{
+  font-size:11px;
   font-weight:700;
   letter-spacing:.14em;
-  color:#b46a3e;
+  color:var(--gold);
   text-transform:uppercase;
 }
 h2{
   font-family:"Fraunces","Prompt",serif;
-  font-size:clamp(26px,3.2vw,36px);
-  margin:4px 0 6px;
-  color:var(--ink);
+  font-size:clamp(24px,3vw,32px);
+  margin:4px 0 0;
+  color:#fff;
 }
-.sub{color:var(--dim);margin:0;font-size:14.5px}
 
-.filters{
+/* Filter Bar */
+.filter-strip{
   display:flex;
-  gap:10px;
   flex-wrap:wrap;
+  gap:8px;
   align-items:center;
-  margin-bottom:26px;
-  background:#fff;
+  margin-bottom:24px;
   padding:12px 16px;
-  border-radius:22px;
-  border:1px solid var(--line);
+  background:var(--card-dark);
+  border:1px solid var(--border);
+  border-radius:18px;
 }
-.pill{
-  padding:7px 16px;
+.f-pill{
+  padding:7px 15px;
   border-radius:999px;
-  border:1px solid var(--line);
-  background:var(--cream);
-  cursor:pointer;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.03);
+  color:var(--dim);
   font-family:inherit;
-  font-size:13px;
+  font-size:12.5px;
   font-weight:500;
-  color:var(--ink);
+  cursor:pointer;
   transition:all .15s;
 }
-.pill.on{
-  background:var(--teal);
-  color:#fff;
-  border-color:var(--teal);
+.f-pill:hover{color:#fff;border-color:var(--gold)}
+.f-pill.on{
+  background:var(--gold);
+  color:#091712;
+  border-color:var(--gold);
+  font-weight:700;
 }
-select{
-  padding:8px 14px;
+.f-select{
+  padding:7px 14px;
   border-radius:999px;
-  border:1px solid var(--line);
-  background:var(--cream);
+  border:1px solid var(--border);
+  background:var(--card);
+  color:#fff;
   font-family:inherit;
-  font-size:13px;
-  color:var(--ink);
+  font-size:12.5px;
 }
-.count{margin-left:auto;color:var(--dim);font-size:13px;font-weight:600}
+.f-count{
+  margin-left:auto;
+  font-size:12.5px;
+  color:var(--gold);
+  font-weight:600;
+}
 
-.grid{
+/* 5-Column Betta Marketplace Cards (เหมือนแถวการ์ดปลาด้านล่างในภาพ) */
+.fish-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
-  gap:22px;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:18px;
 }
-.card{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:24px;
+.f-card{
+  background:var(--card-dark);
+  border:1px solid var(--border);
+  border-radius:20px;
   overflow:hidden;
   cursor:pointer;
-  transition:transform .2s,box-shadow .2s;
+  display:flex;
+  flex-direction:column;
+  transition:transform .2s, border-color .2s, box-shadow .2s;
 }
-.card:hover{
+.f-card:hover{
   transform:translateY(-4px);
-  box-shadow:0 18px 34px rgba(20,40,46,.1);
+  border-color:var(--gold);
+  box-shadow:0 16px 32px rgba(0,0,0,.45);
 }
-.art{
+.f-thumb{
   position:relative;
-  aspect-ratio:4/3;
-  background:linear-gradient(180deg,#124956,#0a2b33);
+  aspect-ratio:4/4.3;
+  background:#030907;
+  overflow:hidden;
 }
-.art svg,.art img{width:100%;height:100%;object-fit:cover;display:block}
-.tag{
+.f-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .35s ease;
+}
+.f-card:hover .f-thumb img{transform:scale(1.05)}
+.badge-id{
   position:absolute;
-  top:12px;
-  padding:4px 12px;
+  top:10px;
+  left:10px;
+  background:rgba(7,21,17,.85);
+  border:1px solid var(--border-strong);
+  color:var(--gold);
+  font-size:11px;
+  font-weight:700;
+  padding:3px 10px;
   border-radius:999px;
-  font-size:11.5px;
-  font-weight:600;
 }
-.tag.code{left:12px;background:rgba(255,255,255,.94);color:var(--ink)}
-.tag.st{right:12px;color:#fff}
-.st.ว่าง{background:var(--ok)}.st.จอง{background:var(--warn)}.st.ขายแล้ว{background:var(--bad)}
-.body{padding:18px}
-.body h3{margin:0 0 3px;font-size:18px;font-weight:700}
-.meta{color:var(--dim);font-size:13px;margin-bottom:14px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.price{font-size:21px;font-weight:700;color:var(--teal)}
-.ask{
-  padding:8px 16px;
+.badge-st{
+  position:absolute;
+  top:10px;
+  right:10px;
+  font-size:11px;
+  font-weight:700;
+  padding:3px 10px;
   border-radius:999px;
-  background:var(--coral);
   color:#fff;
-  font-weight:600;
-  font-size:13px;
 }
-.ask:hover{background:var(--coral-hover)}
-.ask.off{background:#ebe6dc;color:#98a1a4;pointer-events:none}
-.sold .art{filter:grayscale(.85) brightness(.88)}
-.empty{grid-column:1/-1;text-align:center;color:var(--dim);padding:42px 0;background:#fff;border-radius:24px;border:1px solid var(--line)}
+.st-ready{background:var(--ok)}
+.st-show{background:linear-gradient(135deg,#f1cb78,#c69135);color:#091712}
+.st-sold{background:var(--bad)}
 
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:24px;
+.f-info{
+  padding:14px 15px 16px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.seller-row{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:11px;
+  color:var(--dim);
+  margin-bottom:6px;
+}
+.seller-tag{
+  background:var(--gold);
+  color:#091712;
+  font-size:9.5px;
+  font-weight:700;
+  padding:2px 7px;
+  border-radius:999px;
+}
+.price-pill-row{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:6px;
+}
+.discount-pill{
+  background:rgba(241,203,120,.18);
+  border:1px solid var(--border-strong);
+  color:var(--gold-bright);
+  font-size:11px;
+  font-weight:700;
+  padding:2px 8px;
+  border-radius:999px;
+}
+.f-price{
+  font-size:18px;
+  font-weight:700;
+  color:#fff;
+}
+.f-title{
+  margin:0 0 3px;
+  font-size:14.5px;
+  font-weight:600;
+  color:#f3f6f5;
+  line-height:1.35;
+}
+.f-sub{
+  font-size:12px;
+  color:var(--dim);
+  margin-bottom:12px;
+}
+.f-action{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  width:100%;
+  padding:8px 12px;
+  border-radius:999px;
+  background:#06c755;
+  color:#fff;
+  font-size:12.5px;
+  font-weight:700;
+  transition:background .15s;
+}
+.f-action:hover{background:#05b34c}
+.f-action.disabled{
+  background:rgba(255,255,255,.08);
+  color:var(--dim);
+  pointer-events:none;
+}
+.f-card.is-sold .f-thumb img{filter:grayscale(.85) brightness(.75)}
+
+/* Guides & DOA Policy Boxes */
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.info-box{
+  background:var(--card-dark);
+  border:1px solid var(--border);
+  border-radius:22px;
   padding:24px;
 }
-.step b{
+.info-box .num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:rgba(241,203,120,.15);
+  border:1px solid var(--border-strong);
+  color:var(--gold);
+  font-weight:700;
+  margin-bottom:12px;
+}
+.info-box h3{
+  margin:0 0 8px;
+  font-size:16.5px;
+  color:var(--gold-bright);
+}
+.info-box p{
+  margin:0;
+  font-size:13.5px;
+  color:var(--dim);
+  line-height:1.65;
+}
+
+/* Contact CTA Box */
+.contact-banner{
+  background:linear-gradient(135deg, #102820 0%, #0a1b15 100%);
+  border:1px solid var(--border-strong);
+  border-radius:28px;
+  padding:42px 28px;
+  text-align:center;
+}
+.contact-banner h2{margin-bottom:8px}
+.contact-banner p{color:var(--dim);max-width:540px;margin:0 auto 24px;font-size:14.5px}
+.contact-btns{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:16px;
+}
+.btn-line-lg{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:#06c755;
+  color:#fff;
+  font-weight:700;
+  font-size:14px;
+  padding:12px 24px;
+  border-radius:999px;
+}
+.btn-outline-gold{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-weight:600;
+  font-size:14px;
+  padding:12px 24px;
+  border-radius:999px;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+/* Modal */
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(3,10,8,.84);
+  backdrop-filter:blur(8px);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  z-index:60;
+}
+.modal.open{display:flex}
+.m-box{
+  position:relative;
+  background:var(--card-dark);
+  border:1px solid var(--border-strong);
+  border-radius:26px;
+  max-width:840px;
+  width:100%;
   display:grid;
-  place-items:center;
+  grid-template-columns:1.05fr .95fr;
+  overflow:hidden;
+  box-shadow:0 30px 70px rgba(0,0,0,.65);
+}
+.m-media{background:#030907;position:relative}
+.m-media img{width:100%;height:100%;object-fit:cover;display:block;min-height:360px}
+.m-body{padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between}
+.m-body h3{font-family:"Fraunces","Prompt",serif;font-size:24px;margin:10px 0 6px;color:#fff}
+.m-specs{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  background:rgba(255,255,255,.04);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:10px;
+  text-align:center;
+  margin:14px 0;
+}
+.m-specs small{display:block;font-size:11px;color:var(--dim)}
+.m-specs strong{font-size:13px;color:#fff}
+.m-desc{font-size:13.5px;color:var(--dim);margin:0 0 16px}
+.m-price{font-size:28px;font-weight:700;color:var(--gold);margin-bottom:14px}
+.m-close{
+  position:absolute;
+  top:14px;
+  right:14px;
+  z-index:5;
   width:38px;
   height:38px;
-  border-radius:14px;
-  background:var(--teal);
+  border-radius:50%;
+  border:1px solid var(--border-strong);
+  background:rgba(7,21,17,.9);
   color:#fff;
-  margin-bottom:14px;
-  font-size:15px;
+  font-size:20px;
+  cursor:pointer;
 }
-.step h3{margin:0 0 6px;font-size:16.5px}
-.step p{margin:0;color:var(--dim);font-size:14px}
 
-.policy{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pol{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:24px;
-  padding:24px;
-}
-.pol h3{margin:0 0 8px;font-size:16.5px;color:var(--teal)}
-.pol p{margin:0;color:var(--dim);font-size:14px}
-
-.contact-card{
-  background:var(--teal);
-  color:#fff;
-  border-radius:var(--r);
-  padding:48px 26px;
+footer{
+  border-top:1px solid var(--border);
+  padding:26px 0 36px;
   text-align:center;
-  box-shadow:0 22px 45px rgba(14,62,73,.16);
+  font-size:13px;
+  color:var(--dim);
 }
-.contact-card h2{color:#fff;margin-top:0}
-.contact-card p{color:#c8dde1;max-width:520px;margin:0 auto 24px}
-.chan{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
-.chbtn{padding:11px 22px;border-radius:999px;color:#fff;font-weight:600;font-size:14px;transition:transform .15s}
-.chbtn:hover{transform:translateY(-2px)}
-.info{color:#c8dde1;font-size:13.5px;display:grid;gap:4px}
 
-.modal{position:fixed;inset:0;background:rgba(14,34,40,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
-.modal.open{display:flex}
-.mbox{position:relative;background:#fff;border-radius:28px;max-width:860px;width:100%;display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden;border:1px solid var(--line)}
-.mart{background:linear-gradient(180deg,#124956,#0a2b33)}
-.mart svg,.mart img{width:100%;height:100%;object-fit:cover;display:block;min-height:340px}
-.mbody{padding:30px 28px}
-.mbody h3{font-family:"Fraunces","Prompt",serif;font-size:26px;margin:10px 0 14px}
-.mcode{color:var(--dim);font-weight:600;margin-left:8px}
-.mbody dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 18px;font-size:14.5px}
-.mbody dt{color:var(--dim)}.mbody dd{margin:0;font-weight:500}
-.mprice{font-size:30px;font-weight:700;color:var(--teal);margin-bottom:16px}
-.macts{display:flex;gap:10px;flex-wrap:wrap}
-.mx,.mn{position:absolute;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.95);font-size:22px;cursor:pointer;line-height:1}
-.mx{top:14px;right:14px}.mn{top:170px}.mn.l{left:14px}.mn.r{left:calc(55% - 54px)}
-
-footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
-
-@media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .nav-pill{display:none}
-  .steps,.policy{grid-template-columns:1fr 1fr}
+@media(max-width:960px){
+  .hero-shell{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .info-grid{grid-template-columns:1fr}
 }
 @media(max-width:680px){
-  .mbox{grid-template-columns:1fr;max-height:92vh;overflow:auto}
-  .mart svg,.mart img{min-height:220px;max-height:260px}
-  .mn{top:110px}.mn.r{left:auto;right:14px}
-  .hero-left{padding:30px 24px}
-  .floating-note{position:static;max-width:100%;margin-top:14px}
-  .spotlight-tag{position:static;margin-bottom:12px;width:fit-content}
-  .hero-photo{min-height:250px}
-}
-@media(max-width:520px){
-  .steps,.policy{grid-template-columns:1fr}
+  .gold-banner{grid-template-columns:1fr;padding:26px 22px}
+  .m-box{grid-template-columns:1fr;max-height:92vh;overflow:auto}
+  .m-media img{min-height:240px;max-height:280px}
 }
 </style>
 </head>
@@ -561,464 +659,364 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
 <header class="topbar">
   <div class="wrap nav-row">
     <a class="brand" href="#top">
-      <div class="brand-badge">🐟</div>
-      <div class="brand-text">
-        <strong id="shopName">SIAM ROYAL BETTA</strong>
-        <span data-i18n="brandTag">CURATED BETTA • DOMESTIC &amp; EXPORT</span>
+      <div class="brand-logo">SIAM ROYAL</div>
+      <div class="brand-sub">
+        <strong>SIAM ROYAL BETTA</strong>
+        <span>PREMIUM BETTA MARKETPLACE</span>
       </div>
     </a>
 
-    <nav class="nav-pill" aria-label="Main menu">
-      <a href="#top" data-i18n="navHome">หน้าหลัก</a>
-      <a href="#fish" data-i18n="navFish">เลือกชมปลา</a>
-      <a href="#order" data-i18n="navOrder">วิธีสั่งซื้อ</a>
-      <a href="#policy" data-i18n="navPolicy">นโยบายร้าน</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#top" class="active" data-i18n="navHome">หน้าหลัก</a>
+      <a href="#listings" data-i18n="navListings">รายการปลากัด</a>
+      <a href="#shipping" data-i18n="navShipping">วิธีจัดส่ง</a>
+      <a href="#doa" data-i18n="navDoa">การรับประกัน DOA</a>
+      <a href="#contact" data-i18n="navContact">ติดต่อฟาร์ม</a>
     </nav>
 
-    <div class="nav-actions">
-      <div class="lang-pill" role="group" aria-label="Language">
+    <div class="nav-right">
+      <div class="lang-switch">
         <button type="button" class="lang-btn on" id="btnTH" onclick="setLang('th')">TH</button>
         <button type="button" class="lang-btn" id="btnEN" onclick="setLang('en')">EN</button>
       </div>
-      <a class="btn-pill btn-white" href="#fish" data-i18n="navCatalogBtn">รายการปลา</a>
-      <a class="btn-pill btn-teal" id="navLine" href="#" target="_blank" rel="noopener">
-        <span data-i18n="lineCta">ทัก LINE</span>
+      <a class="btn-gold" id="topLineBtn" href="https://line.me/ti/p/nQpKqBILm3" target="_blank" rel="noopener">
+        <i class="fa-brands fa-line"></i>
+        <span data-i18n="navLine">แอดไลน์ร้าน</span>
       </a>
     </div>
   </div>
 </header>
 
 <main id="top">
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-left">
-        <div>
-          <span class="eyebrow-pill"><i></i><span data-i18n="heroEyebrow">CURATED ORNAMENTAL BETTA</span></span>
-          <h1 id="heroTitle">คัดสรรปลากัด<br>คุณภาพทุกตัว</h1>
-          <p id="heroDesc">
-            ปลากัดสวยงามคัดเกรดพร้อมรูปถ่ายและคลิปจริงรายตัว รองรับทั้งจัดส่งในประเทศและส่งออกต่างประเทศ สอบถามรายละเอียดได้โดยตรง
-          </p>
-          <div class="hero-cta">
-            <a class="btn-pill btn-coral" href="#fish" data-i18n="heroBtnPrimary">เลือกชมปลาทั้งหมด</a>
-            <a class="btn-pill btn-glass" href="#policy" data-i18n="heroBtnSecondary">เงื่อนไขและการเคลม</a>
+  <!-- HERO SHELL (ตามเลย์เอาต์ภาพตัวอย่าง) -->
+  <div class="hero-wrap">
+    <div class="wrap">
+      <div class="hero-shell">
+        <!-- การ์ดแบนเนอร์สีทองซ้าย -->
+        <div class="gold-banner">
+          <div>
+            <span class="banner-eyebrow">✦ <span data-i18n="heroEyebrow">SIAM ROYAL BETTA EXPERIENCE</span></span>
+            <h1 id="heroTitle">คัดสรรปลากัดเกรดประกวด<br>ภาพถ่ายจากตัวจริง 100%</h1>
+            <p id="heroDesc">เลือกชมปลากัดสายพันธุ์แท้พร้อมรหัสกำกับรายตัว จัดส่งด่วนทั่วไทยและส่งออกต่างประเทศ สั่งซื้อผ่าน LINE ได้ทันที</p>
+            <a class="btn-gold" href="#listings">
+              <span data-i18n="heroBtn">เลือกชมปลากัดทั้งหมด</span> →
+            </a>
+          </div>
+
+          <!-- การ์ดตัวอย่างปลาในแบนเนอร์ทอง -->
+          <div class="banner-preview">
+            <small>FEATURED #BT-01</small>
+            <div class="banner-preview-img">
+              <img src="https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=600&q=85" alt="Halfmoon Mustard Gas">
+            </div>
+            <a class="banner-preview-btn" href="#listings" data-i18n="previewCta">ดูรายละเอียดตัวนี้</a>
           </div>
         </div>
 
-        <div class="stats-row">
-          <div class="stat-box">
-            <strong id="statCount">6</strong>
-            <span data-i18n="stat1">ตัวพร้อมคัดเลือก</span>
+        <!-- กล่องเลือกหมวดหมู่ด่วนด้านขวา (Browse by option) -->
+        <div class="quick-browse">
+          <h3 data-i18n="browseTitle">เลือกดูตามประเภทและสถานะ</h3>
+          <div class="option-list">
+            <div class="opt-row" onclick="quickFilter('ALL', 'พร้อมส่ง')">
+              <span data-i18n="optReady">พร้อมส่งทันที (Ready to Ship)</span>
+              <span class="arrow">→</span>
+            </div>
+            <div class="opt-row" onclick="quickFilter('ALL', 'เกรดประกวด')">
+              <span data-i18n="optShow">เกรดประกวดคัดพิเศษ (Show Grade)</span>
+              <span class="arrow">→</span>
+            </div>
+            <div class="opt-row" onclick="quickFilter('Halfmoon', 'ALL')">
+              <span data-i18n="optHm">สายพันธุ์ Halfmoon / Crowntail</span>
+              <span class="arrow">→</span>
+            </div>
           </div>
-          <div class="stat-box">
-            <strong>24h</strong>
-            <span data-i18n="stat2">สิทธิ์จองหลังทัก</span>
-          </div>
-          <div class="stat-box">
-            <strong>100%</strong>
-            <span data-i18n="stat3">ถ่ายจากปลาตัวจริง</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-right">
-        <div class="spotlight-tag">
-          <small data-i18n="spotEyebrow">FEATURED SPECIMEN</small>
-          <strong id="spotName">น้ำเงินหมึก #B-001</strong>
-        </div>
-
-        <div class="hero-photo" onclick="openFish(0)">
-          <img id="spotImg" src="https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=900&q=85" alt="Featured Betta">
-        </div>
-
-        <div class="floating-note">
-          <span class="note-badge" data-i18n="noteBadge">Verified Media</span>
-          <p id="noteText">ตรวจสอบรูปถ่ายและวิดีโอตอนพองจริงก่อนตัดสินใจสั่งซื้อทุกรายการ</p>
+          <a class="btn-gold" style="width:100%" href="https://line.me/ti/p/nQpKqBILm3" target="_blank" rel="noopener">
+            <span>• <span data-i18n="optLine">ทักแชท LINE สอบถาม / ขอดูคลิป</span></span>
+          </a>
         </div>
       </div>
     </div>
   </div>
 
-  <section id="fish">
+  <!-- LISTINGS SECTION -->
+  <section id="listings">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-bar">
         <div>
-          <div class="eyebrow">COLLECTION</div>
-          <h2 data-i18n="fishTitle">รายการปลากัดทั้งหมด</h2>
-          <p class="sub" data-i18n="fishSub">ปลาแต่ละตัวมีรหัสเฉพาะตัวเดียว กดที่การ์ดเพื่อขยายดูรายละเอียดและสั่งซื้อ</p>
+          <div class="sec-eyebrow">— <span data-i18n="listEyebrow">CURATED COLLECTION</span></div>
+          <h2 data-i18n="listTitle">รายการปลากัดพร้อมจำหน่าย</h2>
         </div>
+        <button type="button" class="btn-gold" onclick="quickFilter('ALL','ALL')">
+          <span data-i18n="resetBtn">แสดงทั้งหมด</span> →
+        </button>
       </div>
-      <div class="filters" id="filters"></div>
-      <div class="grid" id="grid"></div>
+
+      <div class="filter-strip" id="filterBar"></div>
+      <div class="fish-grid" id="fishGrid"></div>
     </div>
   </section>
 
-  <section id="order">
+  <!-- SHIPPING & DOA POLICY -->
+  <section id="shipping">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-bar">
         <div>
-          <div class="eyebrow">HOW TO ORDER</div>
-          <h2 data-i18n="orderTitle">ขั้นตอนการสั่งซื้อ</h2>
-          <p class="sub" data-i18n="orderSub">ขั้นตอนง่าย ๆ สำหรับการยืนยันตัวปลาและการจัดส่ง</p>
+          <div class="sec-eyebrow">— <span data-i18n="shipEyebrow">SHIPPING &amp; GUARANTEE</span></div>
+          <h2 data-i18n="shipTitle">การจัดส่งและการรับประกัน DOA 100%</h2>
         </div>
       </div>
-      <div class="steps" id="stepsGrid"></div>
+      <div class="info-grid" id="policyCards"></div>
     </div>
   </section>
 
-  <section id="policy">
+  <!-- CONTACT SECTION -->
+  <section id="contact" style="padding-top:10px">
     <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="eyebrow">FRESHNESS &amp; DOA POLICY</div>
-          <h2 data-i18n="policyTitle">นโยบายการจอง การจัดส่ง และการเคลม</h2>
-          <p class="sub" data-i18n="policySub">เงื่อนไขที่ชัดเจนเพื่อความมั่นใจในการสั่งซื้อ</p>
+      <div class="contact-banner">
+        <div class="sec-eyebrow" style="margin-bottom:6px">DIRECT FARM INQUIRY</div>
+        <h2 data-i18n="contactTitle">ติดต่อสอบถามและสั่งซื้อกับฟาร์มโดยตรง</h2>
+        <p data-i18n="contactDesc">แจ้งรหัสปลาที่สนใจ เช่น #BT-01 เพื่อขอดูคลิปตอนพองเพิ่มเติม หรือสอบถามรอบจัดส่งในประเทศและต่างประเทศ</p>
+        <div class="contact-btns">
+          <a class="btn-line-lg" href="https://line.me/ti/p/nQpKqBILm3" target="_blank" rel="noopener">
+            <i class="fa-brands fa-line text-xl"></i>
+            <span data-i18n="contactLineBtn">เปิดแชท LINE (ID: dewcooling)</span>
+          </a>
+          <button type="button" class="btn-outline-gold" onclick="copyLine()">
+            <i class="fa-regular fa-copy"></i>
+            <span id="copyBtnText">คัดลอก LINE ID: dewcooling</span>
+          </button>
         </div>
-      </div>
-      <div class="policy" id="policyGrid"></div>
-    </div>
-  </section>
-
-  <section id="contact" style="padding-top:16px">
-    <div class="wrap">
-      <div class="contact-card">
-        <h2 data-i18n="contactTitle">ติดต่อสอบถามและสั่งซื้อโดยตรง</h2>
-        <p data-i18n="contactSub">แจ้งรหัสปลาที่สนใจ ขอดูคลิปเพิ่มเติม หรือแจ้งจังหวัด/ประเทศปลายทางเพื่อเช็กค่าจัดส่ง</p>
-        <div class="chan" id="chan"></div>
-        <div class="info" id="info"></div>
+        <div style="font-size:12.5px;color:var(--dim)" data-i18n="farmMeta">
+          อ.ปากเกร็ด จ.นนทบุรี • เปิดตอบแชททุกวัน 09.00 - 22.00 น. • ค่าจัดส่งเหมาจ่าย 60 บาททั่วประเทศ
+        </div>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">© <span id="yr"></span> <span id="shopName2">SIAM ROYAL BETTA</span> • <span id="footerNote">ถ่ายจากปลาจริงในฟาร์ม 100%</span></div>
+  <div class="wrap">© <span id="yr"></span> SIAM ROYAL BETTA • Premium Ornamental Betta Farm</div>
 </footer>
 
-<script>
-const SHOP = {
-  name: "SIAM ROYAL BETTA",
-  line: "@dewcooling",
-  lineDirectUrl: "https://line.me/ti/p/nQpKqBILm3",
-  phone: "0800000000",
-  whatsapp: "66800000000",
-  facebook: "https://facebook.com/yourpage",
-  instagram: "https://instagram.com/yourshop",
-  hoursTh: "ตอบแชททุกวัน 09:00 - 22:00 น.",
-  hoursEn: "Daily Support: 09:00 - 22:00 (GMT+7)",
-  addressTh: "อ.ปากเกร็ด จ.นนทบุรี • จัดส่งทั่วไทย & ส่งออกต่างประเทศ",
-  addressEn: "Pak Kret, Nonthaburi • Domestic Thailand & Worldwide Export",
-  spotlightImg: "https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=900&q=85"
-};
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="m-box" id="modalContent"></div>
+</div>
 
-const FISH = [
-  { id:"B-001", name:"น้ำเงินหมึก", nameEn:"Deep Indigo", tail:"ฮาล์ฟมูน", tailEn:"Halfmoon", color:"น้ำเงิน", colorEn:"Blue", sex:"ผู้", sexEn:"Male", size:"2.5 นิ้ว", sizeEn:"2.5 in", price:450, status:"ว่าง", c1:"#1e40af", c2:"#60a5fa", img:"https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=800&q=80" },
-  { id:"B-002", name:"แดงสด", nameEn:"Crimson Red", tail:"คราวน์เทล", tailEn:"Crowntail", color:"แดง", colorEn:"Red", sex:"ผู้", sexEn:"Male", size:"2.4 นิ้ว", sizeEn:"2.4 in", price:380, status:"ว่าง", c1:"#b91c1c", c2:"#f87171", img:"https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80" },
-  { id:"B-003", name:"ลายหินอ่อน", nameEn:"Red Marble", tail:"ดับเบิลเทล", tailEn:"Doubletail", color:"ลายหินอ่อน", colorEn:"Marble", sex:"ผู้", sexEn:"Male", size:"2.6 นิ้ว", sizeEn:"2.6 in", price:650, status:"จอง", c1:"#f1f5f9", c2:"#ef4444", img:"https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=80" },
-  { id:"B-004", name:"ม่วงนิล", nameEn:"Royal Violet", tail:"ฮาล์ฟมูน", tailEn:"Halfmoon", color:"ม่วง", colorEn:"Purple", sex:"ผู้", sexEn:"Male", size:"2.5 นิ้ว", sizeEn:"2.5 in", price:520, status:"ว่าง", c1:"#6d28d9", c2:"#c084fc", img:"https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=800&q=80" },
-  { id:"B-005", name:"ทองเหลือง", nameEn:"Golden Mustard", tail:"พลาคัด", tailEn:"Plakat", color:"เหลือง", colorEn:"Yellow", sex:"เมีย", sexEn:"Female", size:"2.2 นิ้ว", sizeEn:"2.2 in", price:250, status:"ว่าง", c1:"#ca8a04", c2:"#fde047", img:"" },
-  { id:"B-006", name:"ฟ้าเมทัลลิก", nameEn:"Metallic Sky", tail:"พลาคัด", tailEn:"Plakat", color:"ฟ้า", colorEn:"Sky Blue", sex:"ผู้", sexEn:"Male", size:"2.3 นิ้ว", sizeEn:"2.3 in", price:300, status:"ว่าง", c1:"#0e7490", c2:"#67e8f9", img:"" },
-  { id:"B-007", name:"ส้มไฟ", nameEn:"Flame Orange", tail:"คราวน์เทล", tailEn:"Crowntail", color:"ส้ม", colorEn:"Orange", sex:"ผู้", sexEn:"Male", size:"2.4 นิ้ว", sizeEn:"2.4 in", price:420, status:"ขายแล้ว", c1:"#c2410c", c2:"#fdba74", img:"" },
-  { id:"B-008", name:"ขาวหิมะ", nameEn:"Snow White", tail:"ดับเบิลเทล", tailEn:"Doubletail", color:"ขาว", colorEn:"White", sex:"ผู้", sexEn:"Male", size:"2.5 นิ้ว", sizeEn:"2.5 in", price:700, status:"ว่าง", c1:"#e2e8f0", c2:"#bae6fd", img:"" }
+<script>
+const LINE_URL = "https://line.me/ti/p/nQpKqBILm3";
+const LINE_ID = "dewcooling";
+
+const FISH_LIST = [
+  { id:"BT-01", name:"Halfmoon Mustard Gas", nameTh:"ฮาฟมูน มัสตาร์ดแก๊ส", cat:"Halfmoon", status:"เกรดประกวด", price:890, oldPrice:1150, age:"4.5 เดือน", ageEn:"4.5 mos", size:"2.2 นิ้ว", sizeEn:"2.2 in", img:"https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=800&q=85", desc:"ลำตัวสีน้ำเงินเข้มตัดครีบเหลืองทองมัสตาร์ดคมชัด หางกางเต็ม 180 องศา ก้านครีบแข็งแรง คึกคักพองสู้มือดีมาก", descEn:"Deep royal blue body contrasted with sharp mustard-gold finnage. Full 180-degree spread and active flaring." },
+  { id:"BT-02", name:"HMPK Nemo Galaxy Koi", nameTh:"ปลากัดหม้อ นีโม่กาแล็กซี่", cat:"Koi / Galaxy", status:"พร้อมส่ง", price:650, oldPrice:850, age:"4 เดือน", ageEn:"4 mos", size:"1.8 นิ้ว", sizeEn:"1.8 in", img:"https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=85", desc:"ลวดลายหินอ่อนสลับเกล็ดมุกกาแล็กซี่แวววาวทั่วลำตัว ฟอร์มสั้นกระชับ เครื่องใหญ่ เหมาะทั้งเลี้ยงโชว์และทำพ่อพันธุ์", descEn:"Vibrant marble pattern layered with shimmering galaxy scales across the body. Compact form and strong fins." },
+  { id:"BT-03", name:"Super Red Crowntail", nameTh:"คราวน์เทล ซูเปอร์เรด", cat:"Crowntail", status:"เกรดประกวด", price:950, oldPrice:1200, age:"5 เดือน", ageEn:"5 mos", size:"2.1 นิ้ว", sizeEn:"2.1 in", img:"https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=85", desc:"สีแดงสดเข้มทั้งตัวตั้งแต่หัวจรดปลายหนาม หนามเรียงเส้นสวยสมมาตร แตกปลายสวยสง่างามเวลาพองสู้กระจก", descEn:"Solid deep crimson red from head to ray tips. Symmetrical webbing reduction with clean fin extensions." },
+  { id:"BT-04", name:"Royal Blue HMPK Plakat", nameTh:"ปลากัดหม้อ รอยัลบลู", cat:"Plakat / HMPK", status:"พร้อมส่ง", price:590, oldPrice:750, age:"4 เดือน", ageEn:"4 mos", size:"1.9 นิ้ว", sizeEn:"1.9 in", img:"https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=800&q=85", desc:"เกล็ดสีน้ำเงินครามเงางามไร้ตำหนิ ฟอร์มสมส่วน กระโดงตั้งตรง ชายน้ำยาวสวย เลี้ยงง่าย แข็งแรงปราดเปรียว", descEn:"Clean, iridescent royal blue scaling with balanced proportions and hardy, energetic temperament." },
+  { id:"BT-05", name:"Avatar Copper Galaxy", nameTh:"อวตาร คอปเปอร์ กาแล็กซี่", cat:"Koi / Galaxy", status:"เกรดประกวด", price:1090, oldPrice:1390, age:"4.5 เดือน", ageEn:"4.5 mos", size:"1.9 นิ้ว", sizeEn:"1.9 in", img:"https://images.unsplash.com/photo-1571752726703-5e7d1f6a986d?auto=format&fit=crop&w=800&q=85", desc:"พื้นลำตัวสีดำสนิทตัดเกล็ดมุกฟ้าอมเขียวและทองแดงระยิบระยับ สวยสะกดตาเมื่อเปิดไฟตู้ปลา", descEn:"Jet-black base body accented with shimmering turquoise and copper galaxy scales." },
+  { id:"BT-06", name:"Hellboy Red HMPK", nameTh:"ปลากัดหม้อ เฮลล์บอย", cat:"Plakat / HMPK", status:"พร้อมส่ง", price:750, oldPrice:920, age:"4 เดือน", ageEn:"4 mos", size:"1.85 นิ้ว", sizeEn:"1.85 in", img:"https://images.unsplash.com/photo-1524704796725-9fc3044a58b2?auto=format&fit=crop&w=800&q=85", desc:"สายเลือดเฮลล์บอยแท้ สีแดงเพลิงตัดหน้ากากเข้ม ดุดัน คึกคักตลอดเวลา ฟอร์มสวยพร้อมขึ้นตู้โชว์", descEn:"Authentic Hellboy bloodline with fiery red coloration, bold dark mask, and strong flaring posture." },
+  { id:"BT-07", name:"Copper Gold Halfmoon", nameTh:"ฮาฟมูน คอปเปอร์โกลด์", cat:"Halfmoon", status:"จองแล้ว", price:1190, oldPrice:1450, age:"4.5 เดือน", ageEn:"4.5 mos", size:"2.2 นิ้ว", sizeEn:"2.2 in", img:"https://images.unsplash.com/photo-1516683037151-9a17603a8dc7?auto=format&fit=crop&w=800&q=85", desc:"ประกายทองแดงเมทัลลิกสะท้อนไฟตู้ปลาโดดเด่นมาก เครื่องใหญ่กางเต็มวง ขอบหางขาวบางสวยงาม", descEn:"Brilliant metallic copper-gold sheen under aquarium lighting, featuring full caudal spread." },
+  { id:"BT-08", name:"Black Orchid Crowntail", nameTh:"คราวน์เทล แบล็กออร์คิด", cat:"Crowntail", status:"พร้อมส่ง", price:690, oldPrice:890, age:"4 เดือน", ageEn:"4 mos", size:"2.0 นิ้ว", sizeEn:"2.0 in", img:"https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80", desc:"โทนสีดำเหลือบน้ำเงินกล้วยไม้สุดคลาสสิก หนามยาวเรียงเป็นระเบียบ คึกคักพองเก่ง เลี้ยงง่าย", descEn:"Classic obsidian black with metallic blue-orchid highlights, neat fin rays, and lively flaring." }
 ];
 
 const I18N = {
   th: {
-    brandTag: "CURATED BETTA • DOMESTIC & EXPORT",
-    navHome: "หน้าหลัก",
-    navFish: "เลือกชมปลา",
-    navOrder: "วิธีสั่งซื้อ",
-    navPolicy: "นโยบายร้าน",
-    navCatalogBtn: "รายการปลา",
-    lineCta: "ทัก LINE",
-    heroEyebrow: "CURATED ORNAMENTAL BETTA",
-    heroTitle: "คัดสรรปลากัด<br>คุณภาพทุกตัว",
-    heroDesc: "ปลากัดสวยงามคัดเกรดพร้อมรูปถ่ายและคลิปจริงรายตัว รองรับทั้งจัดส่งในประเทศและส่งออกต่างประเทศ สอบถามรายละเอียดได้โดยตรง",
-    heroBtnPrimary: "เลือกชมปลาทั้งหมด",
-    heroBtnSecondary: "เงื่อนไขและการเคลม",
-    stat1: "ตัวพร้อมคัดเลือก",
-    stat2: "สิทธิ์จองหลังทัก",
-    stat3: "ถ่ายจากปลาตัวจริง",
-    spotEyebrow: "FEATURED SPECIMEN",
-    noteBadge: "Verified Media",
-    noteText: "ตรวจสอบรูปถ่ายและวิดีโอตอนพองจริงก่อนตัดสินใจสั่งซื้อทุกรายการ",
-    fishTitle: "รายการปลากัดทั้งหมด",
-    fishSub: "ปลาแต่ละตัวมีรหัสเฉพาะตัวเดียว กดที่การ์ดเพื่อขยายดูรายละเอียดและสั่งซื้อ",
-    allLabel: "ทั้งหมด",
-    allColor: "ทุกสี",
-    allStatus: "ทุกสถานะ",
-    unitCount: "ตัว",
-    empty: "ไม่พบรายการปลาตามตัวกรองที่เลือก ลองเปลี่ยนตัวกรองหรือทัก LINE สอบถามเพิ่มเติม",
-    askBtn: "สอบถาม",
-    queueBtn: "ถามคิว",
-    soldBtn: "ขายแล้ว",
-    orderTitle: "ขั้นตอนการสั่งซื้อ",
-    orderSub: "ขั้นตอนง่าย ๆ สำหรับการยืนยันตัวปลาและการจัดส่ง",
-    steps: [
-      { n:"1", t:"เลือกรหัสปลา", d:"เลือกตัวที่ต้องการและจดรหัสปลา เช่น B-001" },
-      { n:"2", t:"ส่งข้อความสอบถาม", d:"กดปุ่มสอบถามใต้ตัวปลา ข้อความรหัสจะถูกเตรียมไว้ให้อัตโนมัติ" },
-      { n:"3", t:"ยืนยันและชำระเงิน", d:"แจ้งปลายทางเพื่อคำนวณค่าจัดส่ง แล้วชำระเงินเพื่อล็อกตัวปลา" },
-      { n:"4", t:"แพ็กและแจ้งเลขพัสดุ", d:"แพ็กอัดออกซิเจนตามรอบจัดส่ง พร้อมแจ้งเลขติดตามให้ทันที" }
+    navHome:"หน้าหลัก", navListings:"รายการปลากัด", navShipping:"วิธีจัดส่ง", navDoa:"การรับประกัน DOA", navContact:"ติดต่อฟาร์ม", navLine:"แอดไลน์ร้าน",
+    heroEyebrow:"SIAM ROYAL BETTA EXPERIENCE",
+    heroTitle:"คัดสรรปลากัดเกรดประกวด<br>ภาพถ่ายจากตัวจริง 100%",
+    heroDesc:"เลือกชมปลากัดสายพันธุ์แท้พร้อมรหัสกำกับรายตัว จัดส่งด่วนทั่วไทยและส่งออกต่างประเทศ สั่งซื้อผ่าน LINE ได้ทันที",
+    heroBtn:"เลือกชมปลากัดทั้งหมด", previewCta:"ดูรายละเอียดตัวนี้",
+    browseTitle:"เลือกดูตามประเภทและสถานะ",
+    optReady:"พร้อมส่งทันที (Ready to Ship)", optShow:"เกรดประกวดคัดพิเศษ (Show Grade)", optHm:"สายพันธุ์ Halfmoon / Crowntail", optLine:"ทักแชท LINE สอบถาม / ขอดูคลิป",
+    listEyebrow:"CURATED COLLECTION", listTitle:"รายการปลากัดพร้อมจำหน่าย", resetBtn:"แสดงทั้งหมด",
+    allCat:"ทุกสายพันธุ์", allStatus:"ทุกสถานะ", unit:"ตัว",
+    orderBtn:"สั่งซื้อผ่าน LINE", soldBtn:"ติดจองแล้ว",
+    shipEyebrow:"SHIPPING & GUARANTEE", shipTitle:"การจัดส่งและการรับประกัน DOA 100%",
+    policies:[
+      { n:"01", t:"แพ็กอัดออกซิเจน 2 ชั้น", d:"งดอาหารล่วงหน้า 1 วัน แพ็กด้วยน้ำหมักใบหูกวางลดความเครียด อัดออกซิเจนบริสุทธิ์พร้อมกล่องกันกระแทกอย่างดี" },
+      { n:"02", t:"จัดส่งด่วนทั่วไทย & ส่งออก", d:"ในประเทศจัดส่ง EMS / ขนส่งเอกชน รอบจันทร์–พฤหัสบดี ค่าส่งเหมาจ่าย 60 บาท • ต่างประเทศจัดส่งผ่าน Transhipper" },
+      { n:"03", t:"รับประกันการเคลม DOA 100%", d:"หากปลาเสียหายระหว่างจัดส่ง แจ้งภายใน 1 ชั่วโมงพร้อมคลิปวิดีโอต่อเนื่องขณะแกะกล่องโดยไม่ตัดต่อ เคลมฟรีหรือคืนเงินเต็มจำนวน" }
     ],
-    policyTitle: "นโยบายการจอง การจัดส่ง และการเคลม",
-    policySub: "เงื่อนไขที่ชัดเจนเพื่อความมั่นใจในการสั่งซื้อ",
-    policies: [
-      { t:"การจองสินค้า", d:"สำรองสิทธิ์ได้ 24 ชั่วโมง หากไม่ชำระเงินตามกำหนด สถานะจะกลับเป็นว่าง" },
-      { t:"การจัดส่ง", d:"ในประเทศส่งด่วน EMS / เอกชน • ต่างประเทศจัดส่งตามรอบ Transhipper" },
-      { t:"การรับประกันและการเคลม", d:"หากเกิดความเสียหายระหว่างขนส่ง กรุณาแจ้งภายใน 1 ชั่วโมงพร้อมคลิปต่อเนื่องขณะเปิดกล่อง" }
-    ],
-    contactTitle: "ติดต่อสอบถามและสั่งซื้อโดยตรง",
-    contactSub: "แจ้งรหัสปลาที่สนใจ ขอดูคลิปเพิ่มเติม หรือแจ้งจังหวัด/ประเทศปลายทางเพื่อเช็กค่าจัดส่ง",
-    footerNote: "ถ่ายจากปลาจริงในฟาร์ม 100%",
-    statusMap: { "ว่าง":"ว่าง", "จอง":"จองแล้ว", "ขายแล้ว":"ขายแล้ว" },
-    dtTail: "สายพันธุ์หาง", dtColor: "สี", dtSex: "เพศ", dtSize: "ขนาด",
-    lineMsg: f => `สวัสดีครับ สนใจสอบถามปลากัดรหัส ${f.id} (${f.name}) ราคา ฿${f.price.toLocaleString("th-TH")} ครับ`
+    contactTitle:"ติดต่อสอบถามและสั่งซื้อกับฟาร์มโดยตรง",
+    contactDesc:"แจ้งรหัสปลาที่สนใจ เช่น #BT-01 เพื่อขอดูคลิปตอนพองเพิ่มเติม หรือสอบถามรอบจัดส่งในประเทศและต่างประเทศ",
+    contactLineBtn:"เปิดแชท LINE (ID: dewcooling)",
+    farmMeta:"อ.ปากเกร็ด จ.นนทบุรี • เปิดตอบแชททุกวัน 09.00 - 22.00 น. • ค่าจัดส่งเหมาจ่าย 60 บาททั่วประเทศ",
+    statusMap:{ "พร้อมส่ง":"พร้อมส่ง", "เกรดประกวด":"เกรดประกวด", "จองแล้ว":"จองแล้ว" }
   },
   en: {
-    brandTag: "CURATED BETTA • DOMESTIC & EXPORT",
-    navHome: "Home",
-    navFish: "Shop Betta",
-    navOrder: "How to Order",
-    navPolicy: "DOA Policy",
-    navCatalogBtn: "All Fish",
-    lineCta: "Chat LINE",
-    heroEyebrow: "CURATED ORNAMENTAL BETTA",
-    heroTitle: "Better Care<br>for Every Betta",
-    heroDesc: "Individually selected show-grade betta fish with real photos and flaring videos. Domestic Thailand delivery and international export inquiries welcome.",
-    heroBtnPrimary: "Shop Available Betta",
-    heroBtnSecondary: "Freshness & DOA Policy",
-    stat1: "curated specimens",
-    stat2: "reservation hold",
-    stat3: "actual fish media",
-    spotEyebrow: "FEATURED SPECIMEN",
-    noteBadge: "Verified Media",
-    noteText: "Real photos and flaring video verification provided prior to purchase.",
-    fishTitle: "Available Collection",
-    fishSub: "Each betta is a one-of-a-kind specimen. Click any card for full details and direct inquiry.",
-    allLabel: "All",
-    allColor: "All Colors",
-    allStatus: "All Statuses",
-    unitCount: "fish",
-    empty: "No specimens match your current filter. Reset filters or message us directly.",
-    askBtn: "Inquire",
-    queueBtn: "Waitlist",
-    soldBtn: "Sold",
-    orderTitle: "How to Order",
-    orderSub: "Simple steps to confirm availability, shipping, and payment",
-    steps: [
-      { n:"1", t:"Select Betta ID", d:"Browse the collection and note the specimen ID, e.g. B-001." },
-      { n:"2", t:"Send Inquiry", d:"Click Inquire on the card to open chat with the ID pre-filled." },
-      { n:"3", t:"Confirm & Pay", d:"Share your destination for shipping rates and complete payment." },
-      { n:"4", t:"Packing & Dispatch", d:"Oxygen-packed securely with tracking details sent upon dispatch." }
+    navHome:"Home", navListings:"Listings", navShipping:"Shipping", navDoa:"DOA Guarantee", navContact:"Contact", navLine:"Add LINE",
+    heroEyebrow:"SIAM ROYAL BETTA EXPERIENCE",
+    heroTitle:"Exceptional Bettas.<br>Always Within Reach.",
+    heroDesc:"Individually photographed show-grade ornamental bettas with verified IDs. Fast domestic Thailand delivery & worldwide export via Transhipper.",
+    heroBtn:"Explore All Bettas", previewCta:"View Specimen",
+    browseTitle:"Browse by buying option",
+    optReady:"Ready to Ship Now", optShow:"Show Grade Selection", optHm:"Halfmoon & Crowntail", optLine:"Chat on LINE / Request Video",
+    listEyebrow:"CURATED COLLECTION", listTitle:"Special prices available now", resetBtn:"More Fish Listings",
+    allCat:"All Strains", allStatus:"All Statuses", unit:"fish",
+    orderBtn:"Order via LINE", soldBtn:"Reserved",
+    shipEyebrow:"SHIPPING & GUARANTEE", shipTitle:"Safe Packing & 100% DOA Policy",
+    policies:[
+      { n:"01", t:"Double-Bagged Pure Oxygen", d:"24-hour pre-ship fasting, conditioned in Indian almond leaf extract, double-bagged with pure oxygen in insulated boxes." },
+      { n:"02", t:"Domestic & International Export", d:"1–2 day Thailand Express (Mon–Thu) • International shipping coordinated with certified Transhippers worldwide." },
+      { n:"03", t:"100% Live Arrival Guarantee", d:"Report any transit loss within 1 hour of delivery with an unedited continuous unboxing video for a full refund or replacement." }
     ],
-    policyTitle: "Reservation, Shipping & DOA Policy",
-    policySub: "Clear terms for reservation holds, transit safety, and live arrival guarantee.",
-    policies: [
-      { t:"Reservation Hold", d:"Specimens are held for 24 hours. Unpaid reservations return to available status." },
-      { t:"Shipping", d:"Domestic courier: EMS / Express • International export via Transhipper schedule." },
-      { t:"DOA Guarantee", d:"Report transit issues within 1 hour with an unedited unboxing video of the sealed bag." }
-    ],
-    contactTitle: "Contact & Direct Inquiry",
-    contactSub: "Share the betta ID you are interested in, request extra videos, or ask for shipping quotes.",
-    footerNote: "100% Actual Farm Specimen Photography",
-    statusMap: { "ว่าง":"Available", "จอง":"Reserved", "ขายแล้ว":"Sold" },
-    dtTail: "Tail Type", dtColor: "Color", dtSex: "Sex", dtSize: "Size",
-    lineMsg: f => `Hello, I would like to inquire about Betta ID ${f.id} (${f.nameEn || f.name}) - THB ${f.price.toLocaleString("en-US")}.`
+    contactTitle:"Direct Farm Inquiry & Orders",
+    contactDesc:"Message us with the Betta ID (e.g. #BT-01) for flaring videos, export shipping quotes, or instant reservation.",
+    contactLineBtn:"Open LINE Chat (ID: dewcooling)",
+    farmMeta:"Pak Kret, Nonthaburi, Thailand • Daily Support 09:00 - 22:00 (GMT+7)",
+    statusMap:{ "พร้อมส่ง":"Ready", "เกรดประกวด":"Show Grade", "จองแล้ว":"Reserved" }
   }
 };
 
 let LANG = "th";
-const $ = s => document.querySelector(s);
+let selCat = "ALL";
+let selStatus = "ALL";
 const T = () => I18N[LANG];
-const lineUrl = t => {
-  if (SHOP.lineDirectUrl && !t) return SHOP.lineDirectUrl;
-  return "https://line.me/R/oaMessage/" + encodeURIComponent(SHOP.line) + "/?" + encodeURIComponent(t || (LANG === "en" ? "Hello, I am interested in your betta fish." : "สวัสดีครับ สอบถามข้อมูลปลากัดครับ"));
-};
 
-const TAILS = {
-  "ฮาล์ฟมูน":   "M112 75 C150 8,196 22,198 75 C196 128,150 142,112 75Z",
-  "คราวน์เทล":  "M112 75 L192 18 L172 48 L198 40 L174 68 L200 75 L174 82 L198 110 L172 102 L192 132Z",
-  "ดับเบิลเทล": "M112 75 C140 18,185 6,192 44 C172 56,150 66,112 75 C150 84,172 94,192 106 C185 144,140 132,112 75Z",
-  "พลาคัด":     "M112 75 C135 48,166 54,170 75 C166 96,135 102,112 75Z"
-};
-
-function fishTitle(f){ return LANG === "en" ? (f.nameEn || f.name) : f.name; }
-function fishTail(f){ return LANG === "en" ? (f.tailEn || f.tail) : f.tail; }
-function fishColor(f){ return LANG === "en" ? (f.colorEn || f.color) : f.color; }
-function fishSex(f){ return LANG === "en" ? (f.sexEn || f.sex) : f.sex; }
-function fishSize(f){ return LANG === "en" ? (f.sizeEn || f.size) : f.size; }
-function statusText(st){ return T().statusMap[st] || st; }
-
-function fishSVG(f){
-  const g = "g" + f.id.replace(/\W/g,"");
-  return `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${fishTitle(f)}">
-  <defs><linearGradient id="${g}" x1="0" x2="1"><stop offset="0" stop-color="${f.c1}"/><stop offset="1" stop-color="${f.c2}"/></linearGradient></defs>
-  <path d="${TAILS[f.tail] || TAILS["ฮาล์ฟมูน"]}" fill="url(#${g})" opacity=".92"/>
-  <path d="M68 58 C72 26,102 28,108 60Z" fill="${f.c2}" opacity=".9"/>
-  <path d="M72 92 C58 128,96 130,102 94Z" fill="${f.c2}" opacity=".85"/>
-  <ellipse cx="82" cy="75" rx="40" ry="21" fill="url(#${g})"/>
-  <circle cx="58" cy="70" r="5" fill="#fff"/><circle cx="57" cy="70" r="2.6" fill="#0a2b33"/></svg>`;
-}
-
-let LIST = [], cur = 0;
-
-function openFish(i){
-  cur = i;
-  const f = LIST[i] || FISH[0];
-  const digits = (SHOP.whatsapp || "").replace(/\D/g, "");
-  const msg = T().lineMsg(f);
-  const title = fishTitle(f);
-  let m = $("#modal");
-  if (!m) {
-    m = document.createElement("div"); m.id = "modal"; m.className = "modal"; document.body.appendChild(m);
-    m.addEventListener("click", e => {
-      const n = e.target.closest("[data-n]");
-      if (e.target === m || e.target.closest("[data-x]")) closeFish();
-      else if (n) openFish((cur + +n.dataset.n + LIST.length) % LIST.length);
-    });
-  }
-  m.innerHTML = `<div class="mbox" role="dialog" aria-label="${title}">
-    <button class="mx" data-x aria-label="Close">×</button>
-    <button class="mn l" data-n="-1" aria-label="Previous">‹</button>
-    <button class="mn r" data-n="1" aria-label="Next">›</button>
-    <div class="mart">${f.img ? `<img src="${f.img}" alt="${title}">` : fishSVG(f)}</div>
-    <div class="mbody">
-      <span class="tag st ${f.status}" style="position:static">${statusText(f.status)}</span>
-      <span class="mcode">${f.id}</span>
-      <h3>${title}</h3>
-      <dl>
-        <dt>${T().dtTail}</dt><dd>${fishTail(f)}</dd>
-        <dt>${T().dtColor}</dt><dd>${fishColor(f)}</dd>
-        <dt>${T().dtSex}</dt><dd>${fishSex(f)}</dd>
-        <dt>${T().dtSize}</dt><dd>${fishSize(f)}</dd>
-      </dl>
-      <div class="mprice">฿${f.price.toLocaleString("th-TH")}</div>
-      <div class="macts">${f.status === "ขายแล้ว"
-        ? `<span class="btn-pill off">${T().soldBtn}</span>`
-        : `<a class="btn-pill btn-line" target="_blank" rel="noopener" href="${lineUrl(msg)}">${T().lineCta}</a>` + (digits ? `<a class="btn-pill btn-teal" target="_blank" rel="noopener" href="https://wa.me/${digits}?text=${encodeURIComponent(msg)}">WhatsApp</a>` : "")}</div>
-    </div>
-  </div>`;
-  m.classList.add("open");
-  document.body.style.overflow = "hidden";
-}
-function closeFish(){ const m = $("#modal"); if (m) { m.classList.remove("open"); document.body.style.overflow = ""; } }
-
-document.addEventListener("keydown", e => {
-  const m = $("#modal"); if (!m || !m.classList.contains("open")) return;
-  if (e.key === "Escape") closeFish();
-  if (e.key === "ArrowRight") openFish((cur + 1) % LIST.length);
-  if (e.key === "ArrowLeft") openFish((cur - 1 + LIST.length) % LIST.length);
-});
-
-$("#grid").addEventListener("click", e => { if (e.target.closest("a")) return; const c = e.target.closest(".card"); if (c) openFish(+c.dataset.i); });
-
-let tail = "ทั้งหมด", color = "ทั้งหมด", status = "ทั้งหมด";
-
-function renderFilters(){
-  const rawTails = [...new Set(FISH.map(f => f.tail))];
-  const rawColors = [...new Set(FISH.map(f => f.color))];
-  const tailLabel = t => {
-    if (t === "ทั้งหมด") return T().allLabel;
-    const s = FISH.find(f => f.tail === t);
-    return s ? fishTail(s) : t;
-  };
-  const colorLabel = c => {
-    if (c === "ทั้งหมด") return T().allColor;
-    const s = FISH.find(f => f.color === c);
-    return s ? fishColor(s) : c;
-  };
-  $("#filters").innerHTML =
-    ["ทั้งหมด", ...rawTails].map(t => `<button class="pill ${t===tail?"on":""}" data-t="${t}">${tailLabel(t)}</button>`).join("") +
-    `<select id="selColor" aria-label="Color">${["ทั้งหมด", ...rawColors].map(c => `<option value="${c}" ${c===color?"selected":""}>${colorLabel(c)}</option>`).join("")}</select>` +
-    `<select id="selStatus" aria-label="Status">${["ทั้งหมด","ว่าง","จอง","ขายแล้ว"].map(s => `<option value="${s}" ${s===status?"selected":""}>${s==="ทั้งหมด"?T().allStatus:statusText(s)}</option>`).join("")}</select>` +
-    `<span class="count" id="count"></span>`;
-  document.querySelectorAll(".pill").forEach(b => b.onclick = () => { tail = b.dataset.t; render(); });
-  $("#selColor").onchange = e => { color = e.target.value; render(); };
-  $("#selStatus").onchange = e => { status = e.target.value; render(); };
-}
-
-function renderStepsAndPolicy(){
-  $("#stepsGrid").innerHTML = T().steps.map(s => `<div class="step"><b>${s.n}</b><h3>${s.t}</h3><p>${s.d}</p></div>`).join("");
-  $("#policyGrid").innerHTML = T().policies.map(p => `<div class="pol"><h3>${p.t}</h3><p>${p.d}</p></div>`).join("");
-}
-
-function renderContacts(){
-  const C = [
-    ["#06c755", lineUrl(), "LINE " + SHOP.line],
-    ["#25d366", SHOP.whatsapp && "https://wa.me/" + SHOP.whatsapp.replace(/\D/g,""), "WhatsApp"],
-    ["#f3735e", SHOP.phone && "tel:" + SHOP.phone.replace(/\D/g,""), (LANG === "en" ? "Tel " : "โทร ") + SHOP.phone],
-    ["#1877f2", SHOP.facebook, "Facebook"],
-    ["#c13584", SHOP.instagram, "Instagram"]
-  ];
-  $("#chan").innerHTML = C.filter(c => c[1]).map(c => `<a class="chbtn" style="background:${c[0]}" href="${c[1]}" target="_blank" rel="noopener">${c[2]}</a>`).join("");
-  const hours = LANG === "en" ? SHOP.hoursEn : SHOP.hoursTh;
-  const addr = LANG === "en" ? SHOP.addressEn : SHOP.addressTh;
-  $("#info").innerHTML = [hours, addr].filter(Boolean).map(t => `<div>${t}</div>`).join("");
-}
-
-function applyStaticLang(){
-  document.documentElement.lang = LANG;
-  $("#btnTH").classList.toggle("on", LANG === "th");
-  $("#btnEN").classList.toggle("on", LANG === "en");
+function setLang(l){
+  LANG = l;
+  document.documentElement.lang = l;
+  document.getElementById("btnTH").classList.toggle("on", l === "th");
+  document.getElementById("btnEN").classList.toggle("on", l === "en");
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const k = el.dataset.i18n;
     if (T()[k]) el.textContent = T()[k];
   });
-  $("#heroTitle").innerHTML = T().heroTitle;
-  $("#heroDesc").textContent = T().heroDesc;
-  $("#noteText").textContent = T().noteText;
-  $("#footerNote").textContent = T().footerNote;
-  $("#navLine").href = lineUrl();
-  const first = FISH[0];
-  if (first) {
-    $("#spotName").textContent = `${fishTitle(first)} #${first.id}`;
-  }
-  renderStepsAndPolicy();
-  renderContacts();
+  document.getElementById("heroTitle").innerHTML = T().heroTitle;
+  document.getElementById("heroDesc").textContent = T().heroDesc;
+  document.getElementById("farmMeta") && (document.getElementById("farmMeta").textContent = T().farmMeta);
+  renderPolicies();
+  renderAll();
 }
 
-function render(){
+function quickFilter(cat, st){
+  selCat = cat;
+  selStatus = st;
+  renderAll();
+  document.getElementById("listings").scrollIntoView({ behavior:"smooth" });
+}
+
+function renderFilters(){
+  const cats = ["ALL", ...new Set(FISH_LIST.map(f => f.cat))];
+  const statuses = ["ALL", "พร้อมส่ง", "เกรดประกวด", "จองแล้ว"];
+  const bar = document.getElementById("filterBar");
+  bar.innerHTML =
+    cats.map(c => `<button type="button" class="f-pill ${selCat===c?'on':''}" onclick="selCat='${c}';renderAll()">${c==='ALL'?T().allCat:c}</button>`).join("") +
+    `<select class="f-select" onchange="selStatus=this.value;renderAll()">` +
+      statuses.map(s => `<option value="${s}" ${selStatus===s?'selected':''}>${s==='ALL'?T().allStatus:(T().statusMap[s]||s)}</option>`).join("") +
+    `</select>` +
+    `<span class="f-count" id="fishCount"></span>`;
+}
+
+function renderAll(){
   renderFilters();
-  const order = { "ว่าง":0, "จอง":1, "ขายแล้ว":2 };
-  const list = FISH.filter(f => (tail==="ทั้งหมด"||f.tail===tail) && (color==="ทั้งหมด"||f.color===color) && (status==="ทั้งหมด"||f.status===status))
-    .sort((a,b) => order[a.status] - order[b.status]);
-  $("#count").textContent = `${list.length} ${T().unitCount}`;
-  LIST = list;
-  $("#grid").innerHTML = list.length ? list.map((f, i) => {
-    const title = fishTitle(f);
-    const meta = `${fishTail(f)} • ${fishColor(f)} • ${fishSex(f)} • ${fishSize(f)}`;
-    const ctaLabel = f.status === "จอง" ? T().queueBtn : T().askBtn;
+  const filtered = FISH_LIST.filter(f =>
+    (selCat === "ALL" || f.cat === selCat) &&
+    (selStatus === "ALL" || f.status === selStatus)
+  );
+  document.getElementById("fishCount").textContent = `${filtered.length} ${T().unit}`;
+  const grid = document.getElementById("fishGrid");
+  grid.innerHTML = filtered.map(f => {
+    const isSold = f.status === "จองแล้ว";
+    const stClass = isSold ? "st-sold" : (f.status === "เกรดประกวด" ? "st-show" : "st-ready");
+    const stText = T().statusMap[f.status] || f.status;
+    const disc = f.oldPrice ? Math.round((1 - f.price / f.oldPrice) * 100) : 0;
+    const title = LANG === "th" ? `${f.name} (${f.nameTh})` : f.name;
+    const sub = LANG === "th" ? `${f.cat} • อายุ ${f.age} • ${f.size}` : `${f.cat} • ${f.ageEn} • ${f.sizeEn}`;
     return `
-      <article class="card ${f.status==="ขายแล้ว"?"sold":""}" data-i="${i}">
-        <div class="art">${f.img ? `<img src="${f.img}" alt="${title}" loading="lazy">` : fishSVG(f)}
-          <span class="tag code">${f.id}</span><span class="tag st ${f.status}">${statusText(f.status)}</span></div>
-        <div class="body">
-          <h3>${title}</h3>
-          <div class="meta">${meta}</div>
-          <div class="row">
-            <div class="price">฿${f.price.toLocaleString("th-TH")}</div>
-            ${f.status==="ขายแล้ว"
-              ? `<span class="ask off">${T().soldBtn}</span>`
-              : `<a class="ask" target="_blank" rel="noopener" href="${lineUrl(T().lineMsg(f))}">${ctaLabel}</a>`}
-          </div>
+      <article class="f-card ${isSold?'is-sold':''}" onclick="openModal('${f.id}')">
+        <div class="f-thumb">
+          <img src="${f.img}" alt="${f.name}" loading="lazy">
+          <span class="badge-id">#${f.id}</span>
+          <span class="badge-st ${stClass}">${stText}</span>
         </div>
-      </article>`;
-  }).join("") : `<div class="empty">${T().empty}</div>`;
+        <div class="f-info">
+          <div>
+            <div class="seller-row">
+              <span>Siam Royal Betta</span>
+              <span class="seller-tag">Verified Farm</span>
+            </div>
+            <div class="price-pill-row">
+              ${disc > 0 ? `<span class="discount-pill">-${disc}%</span>` : ``}
+              <span class="f-price">฿${f.price.toLocaleString()}</span>
+            </div>
+            <h3 class="f-title">${title}</h3>
+            <div class="f-sub">${sub}</div>
+          </div>
+          ${isSold
+            ? `<span class="f-action disabled">${T().soldBtn}</span>`
+            : `<a class="f-action" href="${LINE_URL}" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                <i class="fa-brands fa-line"></i> ${T().orderBtn}
+              </a>`}
+        </div>
+      </article>
+    `;
+  }).join("");
 }
 
-function setLang(l){
-  LANG = l;
-  applyStaticLang();
-  render();
+function renderPolicies(){
+  document.getElementById("policyCards").innerHTML = T().policies.map(p => `
+    <div class="info-box">
+      <div class="num">${p.n}</div>
+      <h3>${p.t}</h3>
+      <p>${p.d}</p>
+    </div>
+  `).join("");
 }
 
-$("#shopName").textContent = $("#shopName2").textContent = SHOP.name;
-$("#statCount").textContent = FISH.filter(f => f.status === "ว่าง").length;
-const spotImgEl = $("#spotImg");
-spotImgEl.src = SHOP.spotlightImg;
-spotImgEl.onerror = () => { spotImgEl.outerHTML = fishSVG(FISH[0]); };
-$("#yr").textContent = new Date().getFullYear();
-applyStaticLang();
-render();
+function openModal(id){
+  const f = FISH_LIST.find(x => x.id === id);
+  if (!f) return;
+  const isSold = f.status === "จองแล้ว";
+  const stText = T().statusMap[f.status] || f.status;
+  const desc = LANG === "th" ? f.desc : f.descEn;
+  const age = LANG === "th" ? f.age : f.ageEn;
+  const size = LANG === "th" ? f.size : f.sizeEn;
+  document.getElementById("modalContent").innerHTML = `
+    <button type="button" class="m-close" onclick="closeModal()">×</button>
+    <div class="m-media">
+      <img src="${f.img}" alt="${f.name}">
+    </div>
+    <div class="m-body">
+      <div>
+        <span class="badge-id" style="position:static">#${f.id}</span>
+        <span style="margin-left:8px;font-size:12px;color:var(--gold);font-weight:600">${stText}</span>
+        <h3>${f.name}</h3>
+        <div style="font-size:13px;color:var(--gold);margin-bottom:8px">${f.nameTh}</div>
+        <div class="m-specs">
+          <div><small>${LANG==='th'?'สายพันธุ์':'Strain'}</small><strong>${f.cat}</strong></div>
+          <div><small>${LANG==='th'?'อายุ':'Age'}</small><strong>${age}</strong></div>
+          <div><small>${LANG==='th'?'ขนาด':'Size'}</small><strong>${size}</strong></div>
+        </div>
+        <p class="m-desc">${desc}</p>
+      </div>
+      <div>
+        <div class="m-price">฿${f.price.toLocaleString()}</div>
+        ${isSold
+          ? `<span class="f-action disabled">${T().soldBtn}</span>`
+          : `<a class="btn-gold" style="width:100%" href="${LINE_URL}" target="_blank" rel="noopener">
+              <i class="fa-brands fa-line"></i> ${T().orderBtn} (#${f.id})
+            </a>`}
+      </div>
+    </div>
+  `;
+  document.getElementById("modal").classList.add("open");
+}
+
+function closeModal(){
+  document.getElementById("modal").classList.remove("open");
+}
+
+function copyLine(){
+  navigator.clipboard?.writeText(LINE_ID);
+  const btn = document.getElementById("copyBtnText");
+  btn.textContent = LANG === "th" ? "คัดลอก LINE ID เรียบร้อยแล้ว!" : "LINE ID Copied!";
+  setTimeout(() => { btn.textContent = `คัดลอก LINE ID: ${LINE_ID}`; }, 2500);
+}
+
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+document.getElementById("yr").textContent = new Date().getFullYear();
+renderPolicies();
+renderAll();
 </script>
 </body>
 </html>
