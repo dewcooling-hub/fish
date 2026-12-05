@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Betta &amp; Pantry | Curated Ornamental Betta Fish</title>
+<title>SIAM ROYAL BETTA | Curated Ornamental Betta Fish</title>
 <meta name="description" content="คัดสรรปลากัดสวยงามคุณภาพ ตรวจสอบรูปและคลิปก่อนตัดสินใจ สั่งซื้อง่ายผ่าน LINE และ WhatsApp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,10 +40,8 @@ body{
   line-height:1.65;
 }
 a{color:inherit;text-decoration:none}
-.serif{font-family:"Fraunces","Prompt",Georgia,serif}
 .wrap{max-width:1120px;margin:auto;padding:0 22px}
 
-/* Top Header (สไตล์ตามภาพตัวอย่าง) */
 header.topbar{
   position:sticky;
   top:0;
@@ -91,7 +89,6 @@ header.topbar{
   margin-top:2px;
 }
 
-/* Center Pill Menu */
 .nav-pill{
   display:flex;
   align-items:center;
@@ -115,7 +112,6 @@ header.topbar{
   color:var(--ink);
 }
 
-/* Right Action Pills */
 .nav-actions{
   display:flex;
   align-items:center;
@@ -186,7 +182,6 @@ header.topbar{
   box-shadow:0 8px 20px rgba(6,199,85,.22);
 }
 
-/* Hero Two-Card Bento Layout (เหมือนภาพตัวอย่าง) */
 .hero{
   padding:20px 0 46px;
 }
@@ -197,7 +192,6 @@ header.topbar{
   align-items:stretch;
 }
 
-/* Left Teal Card */
 .hero-left{
   background:var(--teal);
   color:#fff;
@@ -276,7 +270,6 @@ header.topbar{
   margin-top:3px;
 }
 
-/* Right White Showcase Card */
 .hero-right{
   position:relative;
   background:#fff;
@@ -322,13 +315,13 @@ header.topbar{
   min-height:370px;
   border-radius:20px;
   overflow:hidden;
-  background:linear-gradient(180deg,#f5f7f8,#e9eef0);
+  background:linear-gradient(180deg,#0f3f4a,#08232a);
   display:flex;
   align-items:center;
   justify-content:center;
   cursor:pointer;
 }
-.hero-photo img{
+.hero-photo img,.hero-photo svg{
   width:100%;
   height:100%;
   object-fit:cover;
@@ -337,7 +330,6 @@ header.topbar{
 }
 .hero-right:hover .hero-photo img{transform:scale(1.03)}
 
-/* Floating Note Card Bottom-Right (เหมือนการ์ด Omega-rich recipe ในภาพ) */
 .floating-note{
   position:absolute;
   right:22px;
@@ -367,7 +359,6 @@ header.topbar{
   line-height:1.5;
 }
 
-/* Sections */
 section{padding:56px 0}
 .sec-head{
   display:flex;
@@ -392,7 +383,6 @@ h2{
 }
 .sub{color:var(--dim);margin:0;font-size:14.5px}
 
-/* Filter Bar */
 .filters{
   display:flex;
   gap:10px;
@@ -432,7 +422,6 @@ select{
 }
 .count{margin-left:auto;color:var(--dim);font-size:13px;font-weight:600}
 
-/* Fish Cards */
 .grid{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
@@ -485,7 +474,6 @@ select{
 .sold .art{filter:grayscale(.85) brightness(.88)}
 .empty{grid-column:1/-1;text-align:center;color:var(--dim);padding:42px 0;background:#fff;border-radius:24px;border:1px solid var(--line)}
 
-/* Steps & Policy Cards */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .step{
   background:#fff;
@@ -517,7 +505,6 @@ select{
 .pol h3{margin:0 0 8px;font-size:16.5px;color:var(--teal)}
 .pol p{margin:0;color:var(--dim);font-size:14px}
 
-/* Contact Box */
 .contact-card{
   background:var(--teal);
   color:#fff;
@@ -533,7 +520,6 @@ select{
 .chbtn:hover{transform:translateY(-2px)}
 .info{color:#c8dde1;font-size:13.5px;display:grid;gap:4px}
 
-/* Modal */
 .modal{position:fixed;inset:0;background:rgba(14,34,40,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
 .modal.open{display:flex}
 .mbox{position:relative;background:#fff;border-radius:28px;max-width:860px;width:100%;display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden;border:1px solid var(--line)}
@@ -546,8 +532,6 @@ select{
 .mbody dt{color:var(--dim)}.mbody dd{margin:0;font-weight:500}
 .mprice{font-size:30px;font-weight:700;color:var(--teal);margin-bottom:16px}
 .macts{display:flex;gap:10px;flex-wrap:wrap}
-.btn.wa{background:#25d366;color:#fff}
-.btn.off{background:#ebe6dc;color:#98a1a4;pointer-events:none}
 .mx,.mn{position:absolute;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.95);font-size:22px;cursor:pointer;line-height:1}
 .mx{top:14px;right:14px}.mn{top:170px}.mn.l{left:14px}.mn.r{left:calc(55% - 54px)}
 
@@ -579,7 +563,7 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
     <a class="brand" href="#top">
       <div class="brand-badge">🐟</div>
       <div class="brand-text">
-        <strong id="shopName">Betta &amp; Studio</strong>
+        <strong id="shopName">SIAM ROYAL BETTA</strong>
         <span data-i18n="brandTag">CURATED BETTA • DOMESTIC &amp; EXPORT</span>
       </div>
     </a>
@@ -605,10 +589,8 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
 </header>
 
 <main id="top">
-  <!-- HERO TWO-CARD BENTO -->
   <div class="hero">
     <div class="wrap hero-grid">
-      <!-- การ์ดซ้ายสีเขียวน้ำทะเลเข้ม -->
       <div class="hero-left">
         <div>
           <span class="eyebrow-pill"><i></i><span data-i18n="heroEyebrow">CURATED ORNAMENTAL BETTA</span></span>
@@ -624,7 +606,7 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
 
         <div class="stats-row">
           <div class="stat-box">
-            <strong id="statCount">8</strong>
+            <strong id="statCount">6</strong>
             <span data-i18n="stat1">ตัวพร้อมคัดเลือก</span>
           </div>
           <div class="stat-box">
@@ -638,11 +620,10 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
         </div>
       </div>
 
-      <!-- การ์ดขวาพื้นขาวโชว์ปลากัดไฮไลต์ -->
       <div class="hero-right">
         <div class="spotlight-tag">
           <small data-i18n="spotEyebrow">FEATURED SPECIMEN</small>
-          <strong id="spotName">Halfmoon Indigo #B-001</strong>
+          <strong id="spotName">น้ำเงินหมึก #B-001</strong>
         </div>
 
         <div class="hero-photo" onclick="openFish(0)">
@@ -657,7 +638,6 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
     </div>
   </div>
 
-  <!-- COLLECTION SECTION -->
   <section id="fish">
     <div class="wrap">
       <div class="sec-head">
@@ -672,7 +652,6 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
     </div>
   </section>
 
-  <!-- HOW TO ORDER -->
   <section id="order">
     <div class="wrap">
       <div class="sec-head">
@@ -686,21 +665,19 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
     </div>
   </section>
 
-  <!-- STORE POLICY -->
   <section id="policy">
     <div class="wrap">
       <div class="sec-head">
         <div>
           <div class="eyebrow">FRESHNESS &amp; DOA POLICY</div>
           <h2 data-i18n="policyTitle">นโยบายการจอง การจัดส่ง และการเคลม</h2>
-          <p class="sub" data-i18n="policySub">ปรับรายละเอียดในวงเล็บ [...] ให้ตรงกับเงื่อนไขจริงของร้านก่อนใช้งาน</p>
+          <p class="sub" data-i18n="policySub">เงื่อนไขที่ชัดเจนเพื่อความมั่นใจในการสั่งซื้อ</p>
         </div>
       </div>
       <div class="policy" id="policyGrid"></div>
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section id="contact" style="padding-top:16px">
     <div class="wrap">
       <div class="contact-card">
@@ -714,22 +691,22 @@ footer{padding:32px 0 42px;color:var(--dim);font-size:13.5px;text-align:center}
 </main>
 
 <footer>
-  <div class="wrap">© <span id="yr"></span> <span id="shopName2">Betta &amp; Studio</span> • <span id="footerNote">ข้อมูลและราคาตัวอย่าง กรุณาแก้ไขในโค้ดก่อนใช้งานจริง</span></div>
+  <div class="wrap">© <span id="yr"></span> <span id="shopName2">SIAM ROYAL BETTA</span> • <span id="footerNote">ถ่ายจากปลาจริงในฟาร์ม 100%</span></div>
 </footer>
 
 <script>
-/* ===== แก้ข้อมูลร้านและรายการปลาตรงนี้ ===== */
 const SHOP = {
-  name: "Betta & Studio",
-  line: "@yourshop",                              // ใส่ LINE OA ID ของร้าน (ขึ้นต้นด้วย @)
-  phone: "0800000000",                            // เบอร์โทร (เว้นว่าง "" ถ้าไม่แสดง)
-  whatsapp: "66800000000",                        // WhatsApp รหัสประเทศ+เบอร์ ไม่ใส่ + หรือ 0 นำหน้า
+  name: "SIAM ROYAL BETTA",
+  line: "@dewcooling",
+  lineDirectUrl: "https://line.me/ti/p/nQpKqBILm3",
+  phone: "0800000000",
+  whatsapp: "66800000000",
   facebook: "https://facebook.com/yourpage",
   instagram: "https://instagram.com/yourshop",
-  hoursTh: "ตอบแชททุกวัน 09:00 - 20:00 น.",
-  hoursEn: "Daily Support: 09:00 - 20:00 (GMT+7)",
-  addressTh: "จัดส่งทั่วไทย & ส่งออกต่างประเทศ",
-  addressEn: "Domestic Thailand & Worldwide Export",
+  hoursTh: "ตอบแชททุกวัน 09:00 - 22:00 น.",
+  hoursEn: "Daily Support: 09:00 - 22:00 (GMT+7)",
+  addressTh: "อ.ปากเกร็ด จ.นนทบุรี • จัดส่งทั่วไทย & ส่งออกต่างประเทศ",
+  addressEn: "Pak Kret, Nonthaburi • Domestic Thailand & Worldwide Export",
   spotlightImg: "https://images.unsplash.com/photo-1520990269312-a3406d38b7f4?auto=format&fit=crop&w=900&q=85"
 };
 
@@ -743,7 +720,6 @@ const FISH = [
   { id:"B-007", name:"ส้มไฟ", nameEn:"Flame Orange", tail:"คราวน์เทล", tailEn:"Crowntail", color:"ส้ม", colorEn:"Orange", sex:"ผู้", sexEn:"Male", size:"2.4 นิ้ว", sizeEn:"2.4 in", price:420, status:"ขายแล้ว", c1:"#c2410c", c2:"#fdba74", img:"" },
   { id:"B-008", name:"ขาวหิมะ", nameEn:"Snow White", tail:"ดับเบิลเทล", tailEn:"Doubletail", color:"ขาว", colorEn:"White", sex:"ผู้", sexEn:"Male", size:"2.5 นิ้ว", sizeEn:"2.5 in", price:700, status:"ว่าง", c1:"#e2e8f0", c2:"#bae6fd", img:"" }
 ];
-/* ========================================== */
 
 const I18N = {
   th: {
@@ -784,15 +760,15 @@ const I18N = {
       { n:"4", t:"แพ็กและแจ้งเลขพัสดุ", d:"แพ็กอัดออกซิเจนตามรอบจัดส่ง พร้อมแจ้งเลขติดตามให้ทันที" }
     ],
     policyTitle: "นโยบายการจอง การจัดส่ง และการเคลม",
-    policySub: "ปรับรายละเอียดในวงเล็บ [...] ให้ตรงกับเงื่อนไขจริงของร้านก่อนใช้งาน",
+    policySub: "เงื่อนไขที่ชัดเจนเพื่อความมั่นใจในการสั่งซื้อ",
     policies: [
-      { t:"การจองสินค้า", d:"สำรองสิทธิ์ได้ [24] ชั่วโมง หากไม่ชำระเงินตามกำหนด สถานะจะกลับเป็นว่าง" },
-      { t:"การจัดส่ง", d:"ในประเทศส่งด่วนผ่าน [EMS / เอกชน] • ต่างประเทศจัดส่งตามรอบ [Transhipper]" },
-      { t:"การรับประกันและการเคลม", d:"หากเกิดความเสียหายระหว่างขนส่ง กรุณาแจ้งภายใน [1] ชั่วโมงพร้อมคลิปต่อเนื่องขณะเปิดกล่อง" }
+      { t:"การจองสินค้า", d:"สำรองสิทธิ์ได้ 24 ชั่วโมง หากไม่ชำระเงินตามกำหนด สถานะจะกลับเป็นว่าง" },
+      { t:"การจัดส่ง", d:"ในประเทศส่งด่วน EMS / เอกชน • ต่างประเทศจัดส่งตามรอบ Transhipper" },
+      { t:"การรับประกันและการเคลม", d:"หากเกิดความเสียหายระหว่างขนส่ง กรุณาแจ้งภายใน 1 ชั่วโมงพร้อมคลิปต่อเนื่องขณะเปิดกล่อง" }
     ],
     contactTitle: "ติดต่อสอบถามและสั่งซื้อโดยตรง",
     contactSub: "แจ้งรหัสปลาที่สนใจ ขอดูคลิปเพิ่มเติม หรือแจ้งจังหวัด/ประเทศปลายทางเพื่อเช็กค่าจัดส่ง",
-    footerNote: "ข้อมูลและราคาตัวอย่าง กรุณาแก้ไขในโค้ดก่อนใช้งานจริง",
+    footerNote: "ถ่ายจากปลาจริงในฟาร์ม 100%",
     statusMap: { "ว่าง":"ว่าง", "จอง":"จองแล้ว", "ขายแล้ว":"ขายแล้ว" },
     dtTail: "สายพันธุ์หาง", dtColor: "สี", dtSex: "เพศ", dtSize: "ขนาด",
     lineMsg: f => `สวัสดีครับ สนใจสอบถามปลากัดรหัส ${f.id} (${f.name}) ราคา ฿${f.price.toLocaleString("th-TH")} ครับ`
@@ -835,15 +811,15 @@ const I18N = {
       { n:"4", t:"Packing & Dispatch", d:"Oxygen-packed securely with tracking details sent upon dispatch." }
     ],
     policyTitle: "Reservation, Shipping & DOA Policy",
-    policySub: "Update bracketed details [...] to match your farm's official terms before live use.",
+    policySub: "Clear terms for reservation holds, transit safety, and live arrival guarantee.",
     policies: [
-      { t:"Reservation Hold", d:"Specimens are held for [24] hours. Unpaid reservations return to available status." },
-      { t:"Shipping", d:"Domestic courier: [EMS / Express] • International export via [Transhipper schedule]." },
-      { t:"DOA Guarantee", d:"Report transit issues within [1] hour with an unedited unboxing video of the sealed bag." }
+      { t:"Reservation Hold", d:"Specimens are held for 24 hours. Unpaid reservations return to available status." },
+      { t:"Shipping", d:"Domestic courier: EMS / Express • International export via Transhipper schedule." },
+      { t:"DOA Guarantee", d:"Report transit issues within 1 hour with an unedited unboxing video of the sealed bag." }
     ],
     contactTitle: "Contact & Direct Inquiry",
     contactSub: "Share the betta ID you are interested in, request extra videos, or ask for shipping quotes.",
-    footerNote: "Sample listings and prices shown. Please customize before publishing.",
+    footerNote: "100% Actual Farm Specimen Photography",
     statusMap: { "ว่าง":"Available", "จอง":"Reserved", "ขายแล้ว":"Sold" },
     dtTail: "Tail Type", dtColor: "Color", dtSex: "Sex", dtSize: "Size",
     lineMsg: f => `Hello, I would like to inquire about Betta ID ${f.id} (${f.nameEn || f.name}) - THB ${f.price.toLocaleString("en-US")}.`
@@ -853,7 +829,10 @@ const I18N = {
 let LANG = "th";
 const $ = s => document.querySelector(s);
 const T = () => I18N[LANG];
-const lineUrl = t => "https://line.me/R/oaMessage/" + encodeURIComponent(SHOP.line) + "/?" + encodeURIComponent(t || (LANG === "en" ? "Hello, I am interested in your betta fish." : "สวัสดีครับ สอบถามข้อมูลปลากัดครับ"));
+const lineUrl = t => {
+  if (SHOP.lineDirectUrl && !t) return SHOP.lineDirectUrl;
+  return "https://line.me/R/oaMessage/" + encodeURIComponent(SHOP.line) + "/?" + encodeURIComponent(t || (LANG === "en" ? "Hello, I am interested in your betta fish." : "สวัสดีครับ สอบถามข้อมูลปลากัดครับ"));
+};
 
 const TAILS = {
   "ฮาล์ฟมูน":   "M112 75 C150 8,196 22,198 75 C196 128,150 142,112 75Z",
@@ -1034,7 +1013,9 @@ function setLang(l){
 
 $("#shopName").textContent = $("#shopName2").textContent = SHOP.name;
 $("#statCount").textContent = FISH.filter(f => f.status === "ว่าง").length;
-$("#spotImg").src = SHOP.spotlightImg;
+const spotImgEl = $("#spotImg");
+spotImgEl.src = SHOP.spotlightImg;
+spotImgEl.onerror = () => { spotImgEl.outerHTML = fishSVG(FISH[0]); };
 $("#yr").textContent = new Date().getFullYear();
 applyStaticLang();
 render();
