@@ -11,43 +11,44 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 :root{
-  --bg:#071511;
-  --bg2:#0c1f19;
-  --card:#10251e;
-  --card-dark:#0b1a15;
-  --border:rgba(241,203,120,.16);
-  --border-strong:rgba(241,203,120,.35);
-  --gold:#f1cb78;
-  --gold-bright:#ffe094;
-  --gold-dark:#8d6423;
-  --ink:#f5f7f6;
-  --dim:#9cb0a8;
-  --ok:#16a366;
-  --warn:#d97706;
-  --bad:#64748b;
-  --r:24px;
+  --bg:#060b14;
+  --bg2:#0b1322;
+  --card:#0f192d;
+  --card-dark:#09101e;
+  --border:rgba(56,189,248,.16);
+  --border-gold:rgba(251,191,36,.38);
+  --cyan:#38bdf8;
+  --indigo:#6366f1;
+  --gold:#fbbf24;
+  --gold-bright:#fde68a;
+  --ink:#f8fafc;
+  --dim:#94a3b8;
+  --ok:#10b981;
+  --bad:#475569;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
   font-family:"Prompt",system-ui,"Noto Sans Thai",sans-serif;
-  background:radial-gradient(1100px 600px at 50% -10%, #133127 0%, var(--bg) 65%);
+  background:
+    radial-gradient(900px 520px at 80% -5%, rgba(56,189,248,.14) 0%, transparent 65%),
+    radial-gradient(850px 500px at 15% 5%, rgba(99,102,241,.14) 0%, transparent 65%),
+    var(--bg);
   color:var(--ink);
   line-height:1.6;
   min-height:100vh;
 }
 a{color:inherit;text-decoration:none}
-.serif{font-family:"Fraunces","Prompt",Georgia,serif}
 .wrap{max-width:1220px;margin:auto;padding:0 22px}
 
-/* Top Navigation (สไตล์ Bettavaro) */
+/* Top Navigation */
 header.topbar{
   position:sticky;
   top:0;
   z-index:40;
-  background:rgba(7,21,17,.9);
-  backdrop-filter:blur(12px);
+  background:rgba(6,11,20,.88);
+  backdrop-filter:blur(14px);
   border-bottom:1px solid var(--border);
 }
 .nav-row{
@@ -55,22 +56,26 @@ header.topbar{
   align-items:center;
   justify-content:space-between;
   height:74px;
-  gap:16px;
+  gap:14px;
 }
 .brand{
   display:flex;
   align-items:center;
   gap:12px;
+  flex-shrink:0;
 }
 .brand-logo{
   font-family:"Fraunces","Prompt",serif;
   font-size:21px;
   font-weight:700;
-  color:#fff;
+  background:linear-gradient(135deg,#ffffff 20%,var(--cyan) 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
   letter-spacing:-.01em;
+  white-space:nowrap;
 }
 .brand-sub{
-  border-left:1px solid var(--border-strong);
+  border-left:1px solid var(--border);
   padding-left:12px;
 }
 .brand-sub strong{
@@ -90,18 +95,19 @@ header.topbar{
 .nav-links{
   display:flex;
   align-items:center;
-  gap:6px;
+  gap:4px;
 }
 .nav-links a{
-  padding:7px 15px;
+  padding:7px 14px;
   border-radius:999px;
   font-size:13px;
   font-weight:500;
   color:var(--dim);
+  white-space:nowrap;
   transition:all .15s;
 }
 .nav-links a:hover, .nav-links a.active{
-  background:rgba(255,255,255,.08);
+  background:rgba(56,189,248,.12);
   color:#fff;
 }
 
@@ -109,6 +115,7 @@ header.topbar{
   display:flex;
   align-items:center;
   gap:10px;
+  flex-shrink:0;
 }
 .lang-switch{
   display:inline-flex;
@@ -129,16 +136,16 @@ header.topbar{
   cursor:pointer;
 }
 .lang-btn.on{
-  background:var(--gold);
-  color:#0a1813;
+  background:var(--cyan);
+  color:#050a12;
 }
 .btn-gold{
   display:inline-flex;
   align-items:center;
   justify-content:center;
   gap:8px;
-  background:linear-gradient(135deg, var(--gold-bright), var(--gold));
-  color:#091712;
+  background:linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
+  color:#070d17;
   font-weight:700;
   font-size:13px;
   padding:10px 20px;
@@ -146,38 +153,40 @@ header.topbar{
   border:0;
   cursor:pointer;
   font-family:inherit;
-  box-shadow:0 8px 24px rgba(241,203,120,.22);
+  white-space:nowrap;
+  box-shadow:0 8px 24px rgba(251,191,36,.24);
   transition:transform .15s, filter .15s;
 }
-.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
 
-/* Hero Container (กรอบใหญ่ครอบแบนเนอร์ทอง + กล่องเลือกด้านขวา ตามภาพตัวอย่าง) */
+/* Hero Container */
 .hero-wrap{
   padding:26px 0 38px;
 }
 .hero-shell{
-  background:linear-gradient(145deg, #0d231c 0%, #091914 100%);
+  background:linear-gradient(145deg, rgba(15,25,45,.92) 0%, rgba(9,16,30,.96) 100%);
   border:1px solid var(--border);
   border-radius:28px;
   padding:22px;
   display:grid;
   grid-template-columns:1.45fr .85fr;
   gap:22px;
-  box-shadow:0 28px 60px rgba(0,0,0,.45);
+  box-shadow:0 28px 60px rgba(0,0,0,.55);
 }
 
-/* Left Golden Promo Card */
-.gold-banner{
+/* Left Modern Iridescent Betta Banner */
+.modern-banner{
   position:relative;
   border-radius:22px;
   padding:36px 34px;
   background:
-    radial-gradient(450px 320px at 85% 50%, rgba(255,224,148,.32) 0%, transparent 70%),
-    linear-gradient(125deg, #5d4116 0%, #8f6523 48%, #4b3412 100%);
-  border:1px solid rgba(255,224,148,.35);
+    radial-gradient(460px 340px at 85% 45%, rgba(56,189,248,.34) 0%, transparent 70%),
+    radial-gradient(380px 300px at 15% 85%, rgba(251,191,36,.18) 0%, transparent 70%),
+    linear-gradient(130deg, #0b1b36 0%, #132d59 52%, #0d2244 100%);
+  border:1px solid rgba(56,189,248,.32);
   display:grid;
   grid-template-columns:1.25fr .75fr;
-  gap:20px;
+  gap:22px;
   align-items:center;
   overflow:hidden;
 }
@@ -188,30 +197,30 @@ header.topbar{
   font-size:11px;
   font-weight:700;
   letter-spacing:.14em;
-  color:var(--gold-bright);
+  color:var(--cyan);
   text-transform:uppercase;
 }
-.gold-banner h1{
+.modern-banner h1{
   font-family:"Fraunces","Prompt",serif;
-  font-size:clamp(28px,3.3vw,42px);
-  line-height:1.12;
+  font-size:clamp(27px,3.2vw,40px);
+  line-height:1.15;
   margin:12px 0 12px;
   color:#fff;
 }
-.gold-banner p{
+.modern-banner p{
   margin:0 0 24px;
   font-size:13.5px;
-  color:rgba(255,255,255,.88);
-  line-height:1.6;
+  color:#cbd5e1;
+  line-height:1.65;
 }
 
-/* Mini Betta Showcase Phone/Card inside Gold Banner */
+/* Featured Betta Preview Card inside Banner */
 .banner-preview{
-  background:#0a1914;
-  border:1px solid rgba(255,224,148,.35);
+  background:rgba(6,11,20,.88);
+  border:1px solid var(--border-gold);
   border-radius:20px;
   padding:12px;
-  box-shadow:0 20px 40px rgba(0,0,0,.55);
+  box-shadow:0 20px 40px rgba(0,0,0,.6);
   text-align:center;
 }
 .banner-preview small{
@@ -219,14 +228,14 @@ header.topbar{
   font-size:10px;
   color:var(--gold);
   font-weight:700;
-  letter-spacing:.08em;
+  letter-spacing:.1em;
   margin-bottom:8px;
 }
 .banner-preview-img{
   aspect-ratio:4/4.2;
   border-radius:14px;
   overflow:hidden;
-  background:#040d0a;
+  background:#03060c;
 }
 .banner-preview-img img{
   width:100%;
@@ -237,17 +246,17 @@ header.topbar{
 .banner-preview-btn{
   margin-top:10px;
   display:block;
-  background:#06c755;
+  background:linear-gradient(135deg,#06c755,#059669);
   color:#fff;
-  font-size:11px;
+  font-size:11.5px;
   font-weight:700;
-  padding:6px 10px;
+  padding:7px 10px;
   border-radius:999px;
 }
 
-/* Right Quick Browse Box ("Browse by buying option" สไตล์ภาพตัวอย่าง) */
+/* Right Quick Browse Box */
 .quick-browse{
-  background:rgba(7,19,15,.65);
+  background:rgba(6,11,20,.72);
   border:1px solid var(--border);
   border-radius:22px;
   padding:26px 24px;
@@ -259,12 +268,12 @@ header.topbar{
   margin:0 0 16px;
   font-size:14px;
   font-weight:600;
-  color:#e2ece8;
+  color:#e2e8f0;
 }
 .option-list{
   display:grid;
   gap:10px;
-  margin-bottom:14px;
+  margin-bottom:16px;
 }
 .opt-row{
   display:flex;
@@ -272,22 +281,22 @@ header.topbar{
   justify-content:space-between;
   padding:12px 16px;
   border-radius:14px;
-  background:rgba(255,255,255,.04);
+  background:rgba(255,255,255,.03);
   border:1px solid var(--border);
-  color:#fff;
+  color:#f1f5f9;
   font-size:13.5px;
   font-weight:500;
   cursor:pointer;
   transition:all .15s;
 }
 .opt-row:hover{
-  background:rgba(241,203,120,.12);
-  border-color:var(--gold);
+  background:rgba(56,189,248,.12);
+  border-color:var(--cyan);
 }
-.opt-row span.arrow{color:var(--gold);font-weight:700}
+.opt-row span.arrow{color:var(--cyan);font-weight:700}
 
 /* Section Headers */
-section{padding:36px 0 54px}
+section{padding:34px 0 54px}
 .sec-bar{
   display:flex;
   flex-wrap:wrap;
@@ -300,7 +309,7 @@ section{padding:36px 0 54px}
   font-size:11px;
   font-weight:700;
   letter-spacing:.14em;
-  color:var(--gold);
+  color:var(--cyan);
   text-transform:uppercase;
 }
 h2{
@@ -334,11 +343,11 @@ h2{
   cursor:pointer;
   transition:all .15s;
 }
-.f-pill:hover{color:#fff;border-color:var(--gold)}
+.f-pill:hover{color:#fff;border-color:var(--cyan)}
 .f-pill.on{
-  background:var(--gold);
-  color:#091712;
-  border-color:var(--gold);
+  background:var(--cyan);
+  color:#050b14;
+  border-color:var(--cyan);
   font-weight:700;
 }
 .f-select{
@@ -357,10 +366,10 @@ h2{
   font-weight:600;
 }
 
-/* 5-Column Betta Marketplace Cards (เหมือนแถวการ์ดปลาด้านล่างในภาพ) */
+/* Betta Marketplace Cards (พื้นหลังดำขับสีปลากัดให้เด่นชัด) */
 .fish-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  grid-template-columns:repeat(auto-fill,minmax(225px,1fr));
   gap:18px;
 }
 .f-card{
@@ -375,13 +384,13 @@ h2{
 }
 .f-card:hover{
   transform:translateY(-4px);
-  border-color:var(--gold);
-  box-shadow:0 16px 32px rgba(0,0,0,.45);
+  border-color:var(--cyan);
+  box-shadow:0 16px 34px rgba(56,189,248,.14);
 }
 .f-thumb{
   position:relative;
   aspect-ratio:4/4.3;
-  background:#030907;
+  background:#02050a;
   overflow:hidden;
 }
 .f-thumb img{
@@ -396,9 +405,9 @@ h2{
   position:absolute;
   top:10px;
   left:10px;
-  background:rgba(7,21,17,.85);
-  border:1px solid var(--border-strong);
-  color:var(--gold);
+  background:rgba(6,11,20,.88);
+  border:1px solid var(--border);
+  color:var(--cyan);
   font-size:11px;
   font-weight:700;
   padding:3px 10px;
@@ -415,7 +424,7 @@ h2{
   color:#fff;
 }
 .st-ready{background:var(--ok)}
-.st-show{background:linear-gradient(135deg,#f1cb78,#c69135);color:#091712}
+.st-show{background:linear-gradient(135deg,#fde68a,#f59e0b);color:#060b14}
 .st-sold{background:var(--bad)}
 
 .f-info{
@@ -434,8 +443,9 @@ h2{
   margin-bottom:6px;
 }
 .seller-tag{
-  background:var(--gold);
-  color:#091712;
+  background:rgba(56,189,248,.16);
+  border:1px solid rgba(56,189,248,.35);
+  color:var(--cyan);
   font-size:9.5px;
   font-weight:700;
   padding:2px 7px;
@@ -448,8 +458,8 @@ h2{
   margin-bottom:6px;
 }
 .discount-pill{
-  background:rgba(241,203,120,.18);
-  border:1px solid var(--border-strong);
+  background:rgba(251,191,36,.16);
+  border:1px solid var(--border-gold);
   color:var(--gold-bright);
   font-size:11px;
   font-weight:700;
@@ -465,7 +475,7 @@ h2{
   margin:0 0 3px;
   font-size:14.5px;
   font-weight:600;
-  color:#f3f6f5;
+  color:#f8fafc;
   line-height:1.35;
 }
 .f-sub{
@@ -489,11 +499,11 @@ h2{
 }
 .f-action:hover{background:#05b34c}
 .f-action.disabled{
-  background:rgba(255,255,255,.08);
+  background:rgba(255,255,255,.06);
   color:var(--dim);
   pointer-events:none;
 }
-.f-card.is-sold .f-thumb img{filter:grayscale(.85) brightness(.75)}
+.f-card.is-sold .f-thumb img{filter:grayscale(.85) brightness(.72)}
 
 /* Guides & DOA Policy Boxes */
 .info-grid{
@@ -514,9 +524,9 @@ h2{
   width:34px;
   height:34px;
   border-radius:10px;
-  background:rgba(241,203,120,.15);
-  border:1px solid var(--border-strong);
-  color:var(--gold);
+  background:rgba(56,189,248,.14);
+  border:1px solid rgba(56,189,248,.35);
+  color:var(--cyan);
   font-weight:700;
   margin-bottom:12px;
 }
@@ -534,8 +544,8 @@ h2{
 
 /* Contact CTA Box */
 .contact-banner{
-  background:linear-gradient(135deg, #102820 0%, #0a1b15 100%);
-  border:1px solid var(--border-strong);
+  background:linear-gradient(135deg, #0d1d38 0%, #08101f 100%);
+  border:1px solid var(--border-gold);
   border-radius:28px;
   padding:42px 28px;
   text-align:center;
@@ -579,7 +589,7 @@ h2{
 .modal{
   position:fixed;
   inset:0;
-  background:rgba(3,10,8,.84);
+  background:rgba(3,6,12,.85);
   backdrop-filter:blur(8px);
   display:none;
   align-items:center;
@@ -591,16 +601,16 @@ h2{
 .m-box{
   position:relative;
   background:var(--card-dark);
-  border:1px solid var(--border-strong);
+  border:1px solid var(--border);
   border-radius:26px;
   max-width:840px;
   width:100%;
   display:grid;
   grid-template-columns:1.05fr .95fr;
   overflow:hidden;
-  box-shadow:0 30px 70px rgba(0,0,0,.65);
+  box-shadow:0 30px 70px rgba(0,0,0,.7);
 }
-.m-media{background:#030907;position:relative}
+.m-media{background:#02050a;position:relative}
 .m-media img{width:100%;height:100%;object-fit:cover;display:block;min-height:360px}
 .m-body{padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between}
 .m-body h3{font-family:"Fraunces","Prompt",serif;font-size:24px;margin:10px 0 6px;color:#fff}
@@ -608,7 +618,7 @@ h2{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:8px;
-  background:rgba(255,255,255,.04);
+  background:rgba(255,255,255,.03);
   border:1px solid var(--border);
   border-radius:14px;
   padding:10px;
@@ -627,8 +637,8 @@ h2{
   width:38px;
   height:38px;
   border-radius:50%;
-  border:1px solid var(--border-strong);
-  background:rgba(7,21,17,.9);
+  border:1px solid var(--border);
+  background:rgba(6,11,20,.9);
   color:#fff;
   font-size:20px;
   cursor:pointer;
@@ -642,13 +652,13 @@ footer{
   color:var(--dim);
 }
 
-@media(max-width:960px){
+@media(max-width:980px){
   .hero-shell{grid-template-columns:1fr}
   .nav-links{display:none}
   .info-grid{grid-template-columns:1fr}
 }
 @media(max-width:680px){
-  .gold-banner{grid-template-columns:1fr;padding:26px 22px}
+  .modern-banner{grid-template-columns:1fr;padding:26px 22px}
   .m-box{grid-template-columns:1fr;max-height:92vh;overflow:auto}
   .m-media img{min-height:240px;max-height:280px}
 }
@@ -688,12 +698,12 @@ footer{
 </header>
 
 <main id="top">
-  <!-- HERO SHELL (ตามเลย์เอาต์ภาพตัวอย่าง) -->
+  <!-- HERO SHELL -->
   <div class="hero-wrap">
     <div class="wrap">
       <div class="hero-shell">
-        <!-- การ์ดแบนเนอร์สีทองซ้าย -->
-        <div class="gold-banner">
+        <!-- การ์ดแบนเนอร์น้ำเงิน-ฟ้านีออน-ทอง -->
+        <div class="modern-banner">
           <div>
             <span class="banner-eyebrow">✦ <span data-i18n="heroEyebrow">SIAM ROYAL BETTA EXPERIENCE</span></span>
             <h1 id="heroTitle">คัดสรรปลากัดเกรดประกวด<br>ภาพถ่ายจากตัวจริง 100%</h1>
@@ -703,7 +713,7 @@ footer{
             </a>
           </div>
 
-          <!-- การ์ดตัวอย่างปลาในแบนเนอร์ทอง -->
+          <!-- การ์ดตัวอย่างปลา -->
           <div class="banner-preview">
             <small>FEATURED #BT-01</small>
             <div class="banner-preview-img">
@@ -713,7 +723,7 @@ footer{
           </div>
         </div>
 
-        <!-- กล่องเลือกหมวดหมู่ด่วนด้านขวา (Browse by option) -->
+        <!-- กล่องเลือกหมวดหมู่ด่วนด้านขวา -->
         <div class="quick-browse">
           <h3 data-i18n="browseTitle">เลือกดูตามประเภทและสถานะ</h3>
           <div class="option-list">
@@ -778,7 +788,7 @@ footer{
         <p data-i18n="contactDesc">แจ้งรหัสปลาที่สนใจ เช่น #BT-01 เพื่อขอดูคลิปตอนพองเพิ่มเติม หรือสอบถามรอบจัดส่งในประเทศและต่างประเทศ</p>
         <div class="contact-btns">
           <a class="btn-line-lg" href="https://line.me/ti/p/nQpKqBILm3" target="_blank" rel="noopener">
-            <i class="fa-brands fa-line text-xl"></i>
+            <i class="fa-brands fa-line"></i>
             <span data-i18n="contactLineBtn">เปิดแชท LINE (ID: dewcooling)</span>
           </a>
           <button type="button" class="btn-outline-gold" onclick="copyLine()">
@@ -786,7 +796,7 @@ footer{
             <span id="copyBtnText">คัดลอก LINE ID: dewcooling</span>
           </button>
         </div>
-        <div style="font-size:12.5px;color:var(--dim)" data-i18n="farmMeta">
+        <div id="farmMeta" style="font-size:12.5px;color:var(--dim)" data-i18n="farmMeta">
           อ.ปากเกร็ด จ.นนทบุรี • เปิดตอบแชททุกวัน 09.00 - 22.00 น. • ค่าจัดส่งเหมาจ่าย 60 บาททั่วประเทศ
         </div>
       </div>
@@ -883,7 +893,7 @@ function setLang(l){
   });
   document.getElementById("heroTitle").innerHTML = T().heroTitle;
   document.getElementById("heroDesc").textContent = T().heroDesc;
-  document.getElementById("farmMeta") && (document.getElementById("farmMeta").textContent = T().farmMeta);
+  document.getElementById("farmMeta").textContent = T().farmMeta;
   renderPolicies();
   renderAll();
 }
@@ -981,7 +991,7 @@ function openModal(id){
         <span class="badge-id" style="position:static">#${f.id}</span>
         <span style="margin-left:8px;font-size:12px;color:var(--gold);font-weight:600">${stText}</span>
         <h3>${f.name}</h3>
-        <div style="font-size:13px;color:var(--gold);margin-bottom:8px">${f.nameTh}</div>
+        <div style="font-size:13px;color:var(--cyan);margin-bottom:8px">${f.nameTh}</div>
         <div class="m-specs">
           <div><small>${LANG==='th'?'สายพันธุ์':'Strain'}</small><strong>${f.cat}</strong></div>
           <div><small>${LANG==='th'?'อายุ':'Age'}</small><strong>${age}</strong></div>
